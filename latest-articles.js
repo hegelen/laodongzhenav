@@ -1,41 +1,55 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-11-28 01:55:03
+// 抓取日期:  2026-11-29 00:24:03
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2002": [
+  "2003": [
     {
-      "name": "seth",
-      "year": "02",
-      "title": "Draft your own team",
-      "url": "https://seths.blog/2026/11/draft-your-own-team/",
-      "date": "2026-11-27"
+      "name": "愆伏",
+      "year": "03",
+      "title": "你是在使用 AI，还是在向 AI 许愿？",
+      "url": "https://www.tortorse.com/archives/using-ai-or-making-wishes/",
+      "date": "2026-11-28"
     }
   ],
   "2004": [
+    {
+      "name": "delphij",
+      "year": "04",
+      "title": "为什么FreeBSD虚拟化环境中会优先使用TSC-low而不是kvmclock？",
+      "url": "https://blog.delphij.net/posts/2026/11/kvmclock/",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "竹炉山房",
+      "year": "04",
+      "title": "有点厉害",
+      "url": "https://synyan.cn/t/64429",
+      "date": "2026-11-28"
+    },
     {
       "name": "我的天",
       "year": "04",
       "title": "开会时练字",
       "url": "https://www.xlanda.net/posts/22650",
       "date": "2026-11-28"
-    },
-    {
-      "name": "竹炉山房",
-      "year": "04",
-      "title": "又是个不眠夜",
-      "url": "https://synyan.cn/t/64421",
-      "date": "2026-11-27"
     }
   ],
   "2005": [
     {
-      "name": "Lenciel",
+      "name": "ACEVS",
       "year": "05",
-      "title": "Fragments 0x0027",
-      "url": "https://lenciel.com/2026/11/fragments-0x0027/",
-      "date": "2026-11-27"
+      "title": "碎片2026年11月28日",
+      "url": "https://acevs.com/5395/",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Gea-Suan Lin",
+      "year": "05",
+      "title": "用 agy 時遇到地區限制的問題",
+      "url": "https://blog.gslin.org/archives/2026/11/29/13398/%e7%94%a8-agy-%e6%99%82%e9%81%87%e5%88%b0%e5%9c%b0%e5%8d%80%e9%99%90%e5%88%b6%e7%9a%84%e5%95%8f%e9%a1%8c/",
+      "date": "2026-11-28"
     },
     {
       "name": "王志勇",
@@ -43,133 +57,117 @@ const latestArticlesByYear = {
       "title": "什么样的博文URL美化是最好的？",
       "url": "https://www.auiou.com/pub/2248",
       "date": "2026-11-28"
-    },
+    }
+  ],
+  "2006": [
     {
-      "name": "ACEVS",
-      "year": "05",
-      "title": "皇权本位下的宋江和关羽",
-      "url": "https://acevs.com/5393/",
-      "date": "2026-11-27"
+      "name": "SEISAMUSE",
+      "year": "06",
+      "title": "墨水香薰铺",
+      "url": "https://www.seis-jun.xyz/blog/2026-11-28-Shop-of-ink-and-incense.html",
+      "date": "2026-11-28"
     }
   ],
   "2009": [
     {
-      "name": "张鑫旭",
+      "name": "欧雷流",
       "year": "09",
-      "title": "第一次使用AI + Figma MCP开发网页小结",
-      "url": "https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/",
-      "date": "2026-11-27"
-    }
-  ],
-  "2012": [
-    {
-      "name": "水拍石",
-      "year": "12",
-      "title": "用ImDisk Toolkit开启内存盘",
-      "url": "https://www.leitao.cn/11646.html",
-      "date": "2026-11-27"
+      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
+      "url": "https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/",
+      "date": "2026-11-28"
     }
   ],
   "2013": [
     {
       "name": "蛋蛋",
       "year": "13",
-      "title": "暖心日历",
-      "url": "https://wuqishi.com/archives/heartwarming-calendar",
-      "date": "2026-11-27"
+      "title": "晨诗三版",
+      "url": "https://wuqishi.com/archives/morning-poem-3-times",
+      "date": "2026-11-28"
     }
   ],
-  "2018": [
+  "2014": [
     {
-      "name": "云奚小屋",
-      "year": "18",
-      "title": "枝叶之间听风的名字",
-      "url": "https://yxgoa.cn/index.php/archives/1035/",
-      "date": "2026-11-27"
+      "name": "孤斗",
+      "year": "14",
+      "title": "你敢聊性吗？",
+      "url": "https://d-d.design/single/20655",
+      "date": "2026-11-28"
     }
   ],
-  "2019": [
+  "2017": [
     {
-      "name": "So!azy",
-      "year": "19",
-      "title": "生活中那些 backup 给我的安全感",
-      "url": "https://blog.solazy.me/20261127/",
-      "date": "2026-11-27"
+      "name": "科学空间",
+      "year": "17",
+      "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
+      "url": "https://kexue.fm/archives/12024",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "碎言",
+      "year": "17",
+      "title": "最近怎么样？",
+      "url": "https://www.suiyan.cc/blog/20261128192626",
+      "date": "2026-11-28"
     }
   ],
   "2020": [
     {
-      "name": "郝鸿涛",
+      "name": "优世界",
       "year": "20",
-      "title": "我能想到的未来",
-      "url": "https://hongtaoh.com/cn/2026/11/27/future/",
-      "date": "2026-11-27"
+      "title": "我结束了一段内耗的关系",
+      "url": "https://usj.cc/20261128151737.html",
+      "date": "2026-11-28"
     }
   ],
   "2021": [
     {
-      "name": "WSH",
-      "year": "21",
-      "title": "土地与人口",
-      "url": "https://www.wsh233.cn/post/土地与人口",
-      "date": "2026-11-27"
-    },
-    {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-11-27：Hub、QA.tech MCP、ExtraOrbital",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-27",
-      "date": "2026-11-27"
+      "title": "Product Hunt 热榜 2026-11-28：Wizstar R1、Depost AI、Contral",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "WSH",
+      "year": "21",
+      "title": "午潮山上等日落",
+      "url": "https://www.wsh233.cn/post/wu-chao-shan-shang-deng-ri-luo",
+      "date": "2026-11-28"
     }
   ],
   "2023": [
     {
-      "name": "湘铭",
+      "name": "兔哥",
       "year": "23",
-      "title": "本来想突破 2 公里，结果被一个包子和 AI 坑在了周末",
-      "url": "https://xiangming.site/1208.html",
-      "date": "2026-11-27"
+      "title": "Antigravity 报错 Agent terminated due to error：原因与解决方法（含 User location is not supported）",
+      "url": "https://uuzi.net/antigravity-agent-terminated-due-to-error/",
+      "date": "2026-11-28"
     },
     {
       "name": "鹿泽",
       "year": "23",
-      "title": "公司网站如何全面做SEO分析？",
-      "url": "https://www.bailuze.com/24718.html",
-      "date": "2026-11-27"
-    },
-    {
-      "name": "核桃",
-      "year": "23",
-      "title": "2026年11月21日，顺德机车文化月",
-      "url": "https://www.htaoo.com/record/945.html",
-      "date": "2026-11-27"
-    }
-  ],
-  "2024": [
-    {
-      "name": "姓王者",
-      "year": "24",
-      "title": "2026 OSGJ 日志二：把战斗调试拆成看得见的场景",
-      "url": "https://xingwangzhe.fun/posts/osgj-devlog-2-debuggable-battle/",
-      "date": "2026-11-27"
+      "title": "如何制定一份能真正落地执行的SEO内容策略？",
+      "url": "https://www.bailuze.com/24727.html",
+      "date": "2026-11-28"
     }
   ],
   "2025": [
     {
-      "name": "Marcus",
+      "name": "礼印外盒",
       "year": "25",
-      "title": "成功的博客",
-      "url": "https://www.immarcus.com/blog/successful-blog",
+      "title": "主题日志 | RivenGeo：让 AI 能直接引用文章",
+      "url": "https://liyinwaihe.com/30.html",
       "date": "2026-11-28"
     }
   ],
   "2026": [
     {
-      "name": "华立",
+      "name": "Sheep5",
       "year": "26",
-      "title": "Altare 容器 透传 做宝塔Web服务记录",
-      "url": "https://www.renhuali.cn/journal/cmwyezjpg07kqchnmama76nbw",
-      "date": "2026-11-27"
+      "title": "爱玛电动车电池真的很耐用",
+      "url": "https://sheep5.net/archives/26112812.html",
+      "date": "2026-11-28"
     }
   ]
 };
