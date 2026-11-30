@@ -1,173 +1,173 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-11-29 00:24:03
+// 抓取日期:  2026-11-30 01:20:45
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2003": [
+  "2000": [
     {
-      "name": "愆伏",
-      "year": "03",
-      "title": "你是在使用 AI，还是在向 AI 许愿？",
-      "url": "https://www.tortorse.com/archives/using-ai-or-making-wishes/",
-      "date": "2026-11-28"
+      "name": "Luca",
+      "year": "00",
+      "title": "今日五分钟",
+      "url": "https://wulujia.com/notes/sp-note-20261129-231831/",
+      "date": "2026-11-29"
     }
   ],
   "2004": [
     {
-      "name": "delphij",
-      "year": "04",
-      "title": "为什么FreeBSD虚拟化环境中会优先使用TSC-low而不是kvmclock？",
-      "url": "https://blog.delphij.net/posts/2026/11/kvmclock/",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "竹炉山房",
-      "year": "04",
-      "title": "有点厉害",
-      "url": "https://synyan.cn/t/64429",
-      "date": "2026-11-28"
-    },
-    {
       "name": "我的天",
       "year": "04",
-      "title": "开会时练字",
-      "url": "https://www.xlanda.net/posts/22650",
-      "date": "2026-11-28"
+      "title": "硬笔乌龙",
+      "url": "https://www.xlanda.net/posts/22654",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "kaix.in",
+      "year": "04",
+      "title": "顺时针、逆时针",
+      "url": "https://kaix.in/2026/1129/",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "TonyBai",
+      "year": "04",
+      "title": "Go 1.28 新特性前瞻：从语言演进到工程底座，Go 正在迎来哪些变化？",
+      "url": "https://tonybai.com/2026/11/30/go-1-28-foresight/",
+      "date": "2026-11-29"
     }
   ],
   "2005": [
     {
       "name": "ACEVS",
       "year": "05",
-      "title": "碎片2026年11月28日",
-      "url": "https://acevs.com/5395/",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Gea-Suan Lin",
-      "year": "05",
-      "title": "用 agy 時遇到地區限制的問題",
-      "url": "https://blog.gslin.org/archives/2026/11/29/13398/%e7%94%a8-agy-%e6%99%82%e9%81%87%e5%88%b0%e5%9c%b0%e5%8d%80%e9%99%90%e5%88%b6%e7%9a%84%e5%95%8f%e9%a1%8c/",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "王志勇",
-      "year": "05",
-      "title": "什么样的博文URL美化是最好的？",
-      "url": "https://www.auiou.com/pub/2248",
-      "date": "2026-11-28"
+      "title": "帮朋友咸鱼买烤箱",
+      "url": "https://acevs.com/5397/",
+      "date": "2026-11-29"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "墨水香薰铺",
-      "url": "https://www.seis-jun.xyz/blog/2026-11-28-Shop-of-ink-and-incense.html",
-      "date": "2026-11-28"
+      "title": "若智",
+      "url": "https://www.seis-jun.xyz/blog/2026-11-29-retard.html",
+      "date": "2026-11-29"
+    }
+  ],
+  "2007": [
+    {
+      "name": "悠见",
+      "year": "07",
+      "title": "重新拿起笔，还是一如既往地舒服",
+      "url": "https://yufm.com/662567.html",
+      "date": "2026-11-29"
     }
   ],
   "2009": [
     {
-      "name": "欧雷流",
+      "name": "标点符",
       "year": "09",
-      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
-      "url": "https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/",
-      "date": "2026-11-28"
+      "title": "《别让猴子跳回背上》读书笔记",
+      "url": "https://www.biaodianfu.com/dont-let-the-monkey-jump-back-onto-your-back/",
+      "date": "2026-11-29"
     }
   ],
-  "2013": [
+  "2012": [
     {
-      "name": "蛋蛋",
-      "year": "13",
-      "title": "晨诗三版",
-      "url": "https://wuqishi.com/archives/morning-poem-3-times",
-      "date": "2026-11-28"
-    }
-  ],
-  "2014": [
-    {
-      "name": "孤斗",
-      "year": "14",
-      "title": "你敢聊性吗？",
-      "url": "https://d-d.design/single/20655",
-      "date": "2026-11-28"
+      "name": "水拍石",
+      "year": "12",
+      "title": "近半年六次拉升后都发生了什么",
+      "url": "https://www.leitao.cn/11662.html",
+      "date": "2026-11-30"
     }
   ],
   "2017": [
     {
-      "name": "科学空间",
+      "name": "雨中野游",
       "year": "17",
-      "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
-      "url": "https://kexue.fm/archives/12024",
-      "date": "2026-11-28"
+      "title": "静电会导致鼠标配对失效",
+      "url": "https://hqidi.com/230.html",
+      "date": "2026-11-29"
     },
     {
-      "name": "碎言",
+      "name": "串串狗小刊",
       "year": "17",
-      "title": "最近怎么样？",
-      "url": "https://www.suiyan.cc/blog/20261128192626",
-      "date": "2026-11-28"
+      "title": "厉害！AI技术把1GB的维基百科无损压缩到105兆！",
+      "url": "https://www.ccgxk.com/emlog_dev/952.html",
+      "date": "2026-11-29"
+    }
+  ],
+  "2018": [
+    {
+      "name": "黑桃三",
+      "year": "18",
+      "title": "第一次出门：北窗",
+      "url": "https://heitaosan.com/article/246",
+      "date": "2026-11-30"
+    }
+  ],
+  "2019": [
+    {
+      "name": "飞蚊话",
+      "year": "19",
+      "title": "巴士驾驶员老玩家，骂骂咧咧评价欧卡2客运 DLC",
+      "url": "https://www.bwsl.wang/talk/190.html",
+      "date": "2026-11-29"
     }
   ],
   "2020": [
     {
-      "name": "优世界",
+      "name": "无妄当自持",
       "year": "20",
-      "title": "我结束了一段内耗的关系",
-      "url": "https://usj.cc/20261128151737.html",
-      "date": "2026-11-28"
+      "title": "给 Fedora 笔记本编译一个贴合硬件的定制内核：Clang + ThinLTO + Secure Boot 全记录",
+      "url": "https://www.insidentally.com/articles/000053/",
+      "date": "2026-11-29"
     }
   ],
   "2021": [
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-11-28：Wizstar R1、Depost AI、Contral",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-28",
-      "date": "2026-11-28"
+      "title": "Product Hunt 热榜 2026-11-29：overads.io、RetainIQ、GrayPass",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-29",
+      "date": "2026-11-29"
     },
     {
       "name": "WSH",
       "year": "21",
       "title": "午潮山上等日落",
       "url": "https://www.wsh233.cn/post/wu-chao-shan-shang-deng-ri-luo",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
+    },
+    {
+      "name": "老苏",
+      "year": "21",
+      "title": "尿亚硝酸盐（NIT）阳性是尿路感染的筛查提示，不是确诊依据",
+      "url": "https://www.laosu.net/archives/3225.html",
+      "date": "2026-11-29"
     }
   ],
   "2023": [
     {
-      "name": "兔哥",
+      "name": "liseezn",
       "year": "23",
-      "title": "Antigravity 报错 Agent terminated due to error：原因与解决方法（含 User location is not supported）",
-      "url": "https://uuzi.net/antigravity-agent-terminated-due-to-error/",
-      "date": "2026-11-28"
+      "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
+      "url": "https://blog.liseezn.top/1062.html/",
+      "date": "2026-11-29"
     },
     {
       "name": "鹿泽",
       "year": "23",
-      "title": "如何制定一份能真正落地执行的SEO内容策略？",
-      "url": "https://www.bailuze.com/24727.html",
-      "date": "2026-11-28"
-    }
-  ],
-  "2025": [
+      "title": "什么是SEO？B2B外贸的全站SEO优化新时代",
+      "url": "https://www.bailuze.com/24729.html",
+      "date": "2026-11-30"
+    },
     {
-      "name": "礼印外盒",
-      "year": "25",
-      "title": "主题日志 | RivenGeo：让 AI 能直接引用文章",
-      "url": "https://liyinwaihe.com/30.html",
-      "date": "2026-11-28"
-    }
-  ],
-  "2026": [
-    {
-      "name": "Sheep5",
-      "year": "26",
-      "title": "爱玛电动车电池真的很耐用",
-      "url": "https://sheep5.net/archives/26112812.html",
-      "date": "2026-11-28"
+      "name": "Siwei Li",
+      "year": "23",
+      "title": "哈苏 XCD 35-100E 镜头下坠的解决办法",
+      "url": "https://siwei.li/hasselblad-xcd-35-100e-lens-creep-fix/",
+      "date": "2026-11-29"
     }
   ]
 };
