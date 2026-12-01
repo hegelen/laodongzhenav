@@ -1,173 +1,179 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-11-30 01:20:45
+// 抓取日期:  2026-12-01 09:01:07
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2000": [
+  "2002": [
     {
-      "name": "Luca",
-      "year": "00",
-      "title": "今日五分钟",
-      "url": "https://wulujia.com/notes/sp-note-20261129-231831/",
-      "date": "2026-11-29"
+      "name": "seth",
+      "year": "02",
+      "title": "Conflict might be their goal",
+      "url": "https://seths.blog/2026/11/conflict-might-be-their-goal/",
+      "date": "2026-11-30"
     }
   ],
   "2004": [
     {
       "name": "我的天",
       "year": "04",
-      "title": "硬笔乌龙",
-      "url": "https://www.xlanda.net/posts/22654",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "kaix.in",
-      "year": "04",
-      "title": "顺时针、逆时针",
-      "url": "https://kaix.in/2026/1129/",
-      "date": "2026-11-29"
-    },
-    {
-      "name": "TonyBai",
-      "year": "04",
-      "title": "Go 1.28 新特性前瞻：从语言演进到工程底座，Go 正在迎来哪些变化？",
-      "url": "https://tonybai.com/2026/11/30/go-1-28-foresight/",
-      "date": "2026-11-29"
+      "title": "茹",
+      "url": "https://www.xlanda.net/posts/22656",
+      "date": "2026-12-01"
     }
   ],
   "2005": [
     {
-      "name": "ACEVS",
+      "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "帮朋友咸鱼买烤箱",
-      "url": "https://acevs.com/5397/",
-      "date": "2026-11-29"
+      "title": "Amazon S3 可以邊上傳邊下載了",
+      "url": "https://blog.gslin.org/archives/2026/12/01/13402/amazon-s3-%e5%8f%af%e4%bb%a5%e9%82%8a%e4%b8%8a%e5%82%b3%e9%82%8a%e4%b8%8b%e8%bc%89%e4%ba%86/",
+      "date": "2026-11-30"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "若智",
-      "url": "https://www.seis-jun.xyz/blog/2026-11-29-retard.html",
-      "date": "2026-11-29"
+      "title": "负重前行",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-01-carry-the-weight.html",
+      "date": "2026-11-30"
     }
   ],
   "2007": [
     {
+      "name": "苏洋",
+      "year": "07",
+      "title": "Linux 软件包下载加速实践：APT Proxy、S3 缓存与离线仓库",
+      "url": "https://soulteary.com/2026/11/30/linux-package-download-acceleration-practice-apt-proxy-s3-cache-and-offline-repository.html",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "老杨",
+      "year": "07",
+      "title": "轻阁：面向智能体的轻量级个人知识库",
+      "url": "https://yangyq.net/2026/12/qinge-a-lightweight-personal-knowledge-base-for-agents.html",
+      "date": "2026-12-01"
+    },
+    {
       "name": "悠见",
       "year": "07",
-      "title": "重新拿起笔，还是一如既往地舒服",
-      "url": "https://yufm.com/662567.html",
-      "date": "2026-11-29"
+      "title": "理智永远是稀缺的",
+      "url": "https://yufm.com/662571.html",
+      "date": "2026-12-01"
     }
   ],
-  "2009": [
+  "2011": [
     {
-      "name": "标点符",
-      "year": "09",
-      "title": "《别让猴子跳回背上》读书笔记",
-      "url": "https://www.biaodianfu.com/dont-let-the-monkey-jump-back-onto-your-back/",
-      "date": "2026-11-29"
-    }
-  ],
-  "2012": [
-    {
-      "name": "水拍石",
-      "year": "12",
-      "title": "近半年六次拉升后都发生了什么",
-      "url": "https://www.leitao.cn/11662.html",
+      "name": "forecho",
+      "year": "11",
+      "title": "用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习",
+      "url": "https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html",
       "date": "2026-11-30"
     }
   ],
-  "2017": [
+  "2013": [
     {
-      "name": "雨中野游",
-      "year": "17",
-      "title": "静电会导致鼠标配对失效",
-      "url": "https://hqidi.com/230.html",
-      "date": "2026-11-29"
-    },
-    {
-      "name": "串串狗小刊",
-      "year": "17",
-      "title": "厉害！AI技术把1GB的维基百科无损压缩到105兆！",
-      "url": "https://www.ccgxk.com/emlog_dev/952.html",
-      "date": "2026-11-29"
+      "name": "林羽凡",
+      "year": "13",
+      "title": "“林羽凡笔记”Web端的Ai助理页增加默认文案",
+      "url": "https://www.linyufan.com/post/6158",
+      "date": "2026-11-30"
     }
   ],
-  "2018": [
+  "2014": [
     {
-      "name": "黑桃三",
-      "year": "18",
-      "title": "第一次出门：北窗",
-      "url": "https://heitaosan.com/article/246",
+      "name": "孤斗",
+      "year": "14",
+      "title": "一个没有「然后」的故事",
+      "url": "https://d-d.design/single/20697",
+      "date": "2026-11-30"
+    }
+  ],
+  "2016": [
+    {
+      "name": "幻影",
+      "year": "16",
+      "title": "去年我做了个疯狂决定：给娃注册了个域名，让他从小当“域名佬”",
+      "url": "https://blog.52hyjs.com/post-1294.html",
       "date": "2026-11-30"
     }
   ],
   "2019": [
     {
-      "name": "飞蚊话",
+      "name": "安静角落",
       "year": "19",
-      "title": "巴士驾驶员老玩家，骂骂咧咧评价欧卡2客运 DLC",
-      "url": "https://www.bwsl.wang/talk/190.html",
-      "date": "2026-11-29"
+      "title": "电影：无名圣人",
+      "url": "https://wuziya.com/327.html",
+      "date": "2026-11-30"
     }
   ],
   "2020": [
     {
-      "name": "无妄当自持",
+      "name": "初然忆",
       "year": "20",
-      "title": "给 Fedora 笔记本编译一个贴合硬件的定制内核：Clang + ThinLTO + Secure Boot 全记录",
-      "url": "https://www.insidentally.com/articles/000053/",
-      "date": "2026-11-29"
+      "title": "大叔的婚礼",
+      "url": "https://www.imcry.vip/post/2026-11-30-2032/",
+      "date": "2026-11-30"
     }
   ],
   "2021": [
     {
-      "name": "DevNow",
-      "year": "21",
-      "title": "Product Hunt 热榜 2026-11-29：overads.io、RetainIQ、GrayPass",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-29",
-      "date": "2026-11-29"
-    },
-    {
       "name": "WSH",
       "year": "21",
-      "title": "午潮山上等日落",
-      "url": "https://www.wsh233.cn/post/wu-chao-shan-shang-deng-ri-luo",
-      "date": "2026-11-29"
+      "title": "随想录V",
+      "url": "https://www.wsh233.cn/post/随想录v",
+      "date": "2026-11-30"
     },
     {
       "name": "老苏",
       "year": "21",
-      "title": "尿亚硝酸盐（NIT）阳性是尿路感染的筛查提示，不是确诊依据",
-      "url": "https://www.laosu.net/archives/3225.html",
-      "date": "2026-11-29"
+      "title": "弥散性血管内凝血，三套评分的取舍",
+      "url": "https://www.laosu.net/archives/3232.html",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "DevNow",
+      "year": "21",
+      "title": "Product Hunt 热榜 2026-11-30：Voice Cursor、Nashra、Skillland",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-11-30",
+      "date": "2026-11-30"
     }
   ],
   "2023": [
     {
-      "name": "liseezn",
-      "year": "23",
-      "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
-      "url": "https://blog.liseezn.top/1062.html/",
-      "date": "2026-11-29"
-    },
-    {
       "name": "鹿泽",
       "year": "23",
-      "title": "什么是SEO？B2B外贸的全站SEO优化新时代",
-      "url": "https://www.bailuze.com/24729.html",
-      "date": "2026-11-30"
-    },
+      "title": "Shopify SEO迁移清单：保护流量、排名和收入的11个步骤",
+      "url": "https://www.bailuze.com/24763.html",
+      "date": "2026-12-01"
+    }
+  ],
+  "2024": [
     {
-      "name": "Siwei Li",
-      "year": "23",
-      "title": "哈苏 XCD 35-100E 镜头下坠的解决办法",
-      "url": "https://siwei.li/hasselblad-xcd-35-100e-lens-creep-fix/",
-      "date": "2026-11-29"
+      "name": "无名",
+      "year": "24",
+      "title": "欧卡 2 1.62 模组发布 – 熏黑尾灯改装件模组",
+      "url": "https://wuminboke.site/uncategorized/ets2-smoked-taillight-for-all-trucks-mod/",
+      "date": "2026-11-30"
+    }
+  ],
+  "2025": [
+    {
+      "name": "心记",
+      "year": "25",
+      "title": "测试",
+      "url": "https://blog.moodlog.cn/moments/qiZypKnw",
+      "date": "2026-12-01"
+    }
+  ],
+  "2026": [
+    {
+      "name": "Sheep5",
+      "year": "26",
+      "title": "今天又是棒棒哒！",
+      "url": "https://sheep5.net/archives/26120114.html",
+      "date": "2026-12-01"
     }
   ]
 };
