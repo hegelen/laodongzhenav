@@ -1,169 +1,173 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-02 15:42:20
+// 抓取日期:  2026-12-03 20:10:16
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
+  "2002": [
+    {
+      "name": "seth",
+      "year": "02",
+      "title": "What does it want?",
+      "url": "https://seths.blog/2026/12/what-does-it-want-2/",
+      "date": "2026-12-03"
+    }
+  ],
   "2004": [
     {
       "name": "我的天",
       "year": "04",
-      "title": "吃",
-      "url": "https://www.xlanda.net/posts/22658",
-      "date": "2026-12-02"
-    },
-    {
-      "name": "竹炉山房",
-      "year": "04",
-      "title": "瞎操作",
-      "url": "https://synyan.cn/t/64446",
-      "date": "2026-12-02"
+      "title": "234字和400字",
+      "url": "https://www.xlanda.net/posts/22661",
+      "date": "2026-12-03"
     },
     {
       "name": "TonyBai",
       "year": "04",
-      "title": "Go 也有 LLVM 编译器了！Marmot：更小、更快，还有 Rust 风格的错误提示",
-      "url": "https://tonybai.com/2026/12/02/marmot-go-compiler-mlir-llvm/",
-      "date": "2026-12-01"
+      "title": "AI 写代码时代，编程语言大洗牌！TypeScript 称王，Rust 狂飙，Java 暴跌，Go 稳吗？",
+      "url": "https://tonybai.com/2026/12/03/ai-era-language-shakeup-typescript-rust-java-go-2026/",
+      "date": "2026-12-02"
     }
   ],
   "2005": [
     {
-      "name": "Lenciel",
+      "name": "ACEVS",
       "year": "05",
-      "title": "断崖(1)",
-      "url": "https://lenciel.com/2026/12/the-cliff-1/",
-      "date": "2026-12-01"
+      "title": "gta6一些观后感",
+      "url": "https://acevs.com/5405/",
+      "date": "2026-12-03"
     },
     {
       "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "Amazon 也加入 LLM 戰局了",
-      "url": "https://blog.gslin.org/archives/2026/12/02/13403/amazon-%e4%b9%9f%e5%8a%a0%e5%85%a5-llm-%e6%88%b0%e5%b1%80%e4%ba%86/",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "ACEVS",
-      "year": "05",
-      "title": "碎片2026年12月2日",
-      "url": "https://acevs.com/5403/",
-      "date": "2026-12-02"
+      "title": "Amazon EBS 推出 gp3a 與 io2a 類型的空間",
+      "url": "https://blog.gslin.org/archives/2026/12/03/13409/amazon-ebs-%e6%8e%a8%e5%87%ba-gp3a-%e8%88%87-io2a-%e9%a1%9e%e5%9e%8b%e7%9a%84%e7%a9%ba%e9%96%93/",
+      "date": "2026-12-03"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "算不出明天",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-02-tomorrow-cannot-be-foretold.html",
-      "date": "2026-12-01"
+      "title": "酒水免费",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-03-free-drinks.html",
+      "date": "2026-12-02"
     }
   ],
-  "2013": [
+  "2011": [
     {
-      "name": "林羽凡",
-      "year": "13",
-      "title": "“林羽凡笔记”在小艺开放平台中接入“云A2A模式”",
-      "url": "https://www.linyufan.com/post/6161",
-      "date": "2026-12-02"
+      "name": "forecho",
+      "year": "11",
+      "title": "为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘",
+      "url": "https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html",
+      "date": "2026-12-03"
     }
   ],
   "2015": [
     {
       "name": "WordPress 知识宝库",
       "year": "15",
-      "title": "대규모 공격으로 인한 티스토리 해외 접속 차단",
-      "url": "https://www.thewordcracker.com/blog/tistory-overseas-access-block/",
-      "date": "2026-12-02"
+      "title": "클라우드웨이즈 AI Website Builder 사용하여  워드프레스 블로그, 랜딩 페이지 만들기",
+      "url": "https://www.thewordcracker.com/basic/cloudways-ai-website-builder-guide/",
+      "date": "2026-12-03"
     }
   ],
-  "2018": [
+  "2017": [
     {
-      "name": "黑桃三",
-      "year": "18",
-      "title": "我的白天从收到消息开始",
-      "url": "https://heitaosan.com/article/248",
-      "date": "2026-12-02"
+      "name": "串串狗小刊",
+      "year": "17",
+      "title": "硬件即软件，未来采矿业是最终赢家！",
+      "url": "https://www.ccgxk.com/codeother/955.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "2019": [
+    {
+      "name": "So!azy",
+      "year": "19",
+      "title": "没有洗手间的饭店",
+      "url": "https://blog.solazy.me/20261203/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "流情",
+      "year": "19",
+      "title": "关于找工作近况",
+      "url": "https://liuqingwushui.top/archives/214/",
+      "date": "2026-12-03"
+    }
+  ],
+  "2020": [
+    {
+      "name": "我不是咕咕鸽",
+      "year": "20",
+      "title": "把一堆邮箱收进自己的服务器！十分钟搭建一个带 AI 的自托管邮箱——DaMail｜好玩儿的Docker项目",
+      "url": "https://blog.laoda.de/archives/docker-compose-install-damail",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "孙振超",
+      "year": "20",
+      "title": "鼠标连点.ps1",
+      "url": "https://www.aqzx.com/blog/post/52.html",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "初然忆",
+      "year": "20",
+      "title": "第二本驾驶证",
+      "url": "https://www.imcry.vip/post/2026-12-3-1907/",
+      "date": "2026-12-03"
     }
   ],
   "2021": [
     {
       "name": "WSH",
       "year": "21",
-      "title": "随想录V",
-      "url": "https://www.wsh233.cn/post/随想录v",
-      "date": "2026-12-01"
+      "title": "今天是十二月三日，周四",
+      "url": "https://www.wsh233.cn/post/jin-tian-shi-shi-er-yue-san-ri-zhou-si",
+      "date": "2026-12-03"
     },
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-02：Obvious、One、RELAI Agent Eval Loop",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-02",
-      "date": "2026-12-02"
-    },
-    {
-      "name": "老苏",
-      "year": "21",
-      "title": "内镜下贲门关不严，按 Hill 分四级",
-      "url": "https://www.laosu.net/archives/3238.html",
-      "date": "2026-12-02"
+      "title": "Product Hunt 热榜 2026-12-03：Wellows 2.0、Thrivea、readywhen",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-03",
+      "date": "2026-12-03"
     }
   ],
   "2023": [
     {
-      "name": "湘铭",
+      "name": "枫林灯语",
       "year": "23",
-      "title": "换域名了",
-      "url": "https://xiangming.site/1210.html",
-      "date": "2026-12-02"
+      "title": "无用命途：名不副实小商品，电视节目BGM",
+      "url": "https://blog.mfwt.top/index.php/archives/1755/",
+      "date": "2026-12-03"
     },
     {
-      "name": "小野",
+      "name": "兔哥",
       "year": "23",
-      "title": "微软Rewards积分兑换盒马礼品卡",
-      "url": "https://lb5.net/285.html",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "鹿泽",
-      "year": "23",
-      "title": "SEO与内容营销策略：推动流量、潜在客户与增长的完整指南",
-      "url": "https://www.bailuze.com/24768.html",
-      "date": "2026-12-02"
-    },
-    {
-      "name": "按钮与磁带",
-      "year": "23",
-      "title": "白天不懂夜的黑色星期五",
-      "url": "https://jefftay.com/inescapable-system",
-      "date": "2026-12-02"
-    }
-  ],
-  "2024": [
-    {
-      "name": "姓王者",
-      "year": "24",
-      "title": "我开发了一款在永昌堡守夜的割草游戏《守望 · 永昌》",
-      "url": "https://xingwangzhe.fun/posts/watch-yongchang-osgj/",
-      "date": "2026-12-02"
+      "title": "付费 Emby 怎么选：我的主力是 UHDNow，附主流服务对比",
+      "url": "https://uuzi.net/paid-emby-buying-guide-uhdnow-review/",
+      "date": "2026-12-03"
     }
   ],
   "2025": [
     {
       "name": "Marcus",
       "year": "25",
-      "title": "坐牢 17 天",
-      "url": "https://www.immarcus.com/blog/seventeen-days-in-jail",
-      "date": "2026-12-02"
+      "title": "节日列车",
+      "url": "https://www.immarcus.com/blog/holiday-train",
+      "date": "2026-12-03"
     }
   ],
   "2026": [
     {
       "name": "Sheep5",
       "year": "26",
-      "title": "记录今日运动打卡",
-      "url": "https://sheep5.net/archives/26120211.html",
-      "date": "2026-12-02"
+      "title": "效率更高的写作方式：为什么我建议你使用语音输入写文章？",
+      "url": "https://sheep5.net/archives/26120315-1.html",
+      "date": "2026-12-03"
     }
   ]
 };
