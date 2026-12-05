@@ -1,173 +1,173 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-03 20:10:16
+// 抓取日期:  2026-12-05 01:43:08
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2002": [
+  "2003": [
     {
-      "name": "seth",
-      "year": "02",
-      "title": "What does it want?",
-      "url": "https://seths.blog/2026/12/what-does-it-want-2/",
-      "date": "2026-12-03"
+      "name": "王通",
+      "year": "03",
+      "title": "王通：一招喝茶的秘法，一杯下去浑身通透",
+      "url": "https://www.ufoer.com/post/14830.html",
+      "date": "2026-12-04"
     }
   ],
   "2004": [
     {
-      "name": "我的天",
-      "year": "04",
-      "title": "234字和400字",
-      "url": "https://www.xlanda.net/posts/22661",
-      "date": "2026-12-03"
-    },
-    {
       "name": "TonyBai",
       "year": "04",
-      "title": "AI 写代码时代，编程语言大洗牌！TypeScript 称王，Rust 狂飙，Java 暴跌，Go 稳吗？",
-      "url": "https://tonybai.com/2026/12/03/ai-era-language-shakeup-typescript-rust-java-go-2026/",
-      "date": "2026-12-02"
+      "title": "Next.js 16.5 引入 Go：全栈框架开始拥抱原生语言！",
+      "url": "https://tonybai.com/2026/12/05/nextjs-16-5-native-go-support/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "我的天",
+      "year": "04",
+      "title": "握笔姿势",
+      "url": "https://www.xlanda.net/posts/22665",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "竹炉山房",
+      "year": "04",
+      "title": "增添了哭泣、流汗、裂开、机智、你懂表情",
+      "url": "https://synyan.cn/t/64454",
+      "date": "2026-12-04"
     }
   ],
   "2005": [
     {
-      "name": "ACEVS",
+      "name": "王志勇",
       "year": "05",
-      "title": "gta6一些观后感",
-      "url": "https://acevs.com/5405/",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "Gea-Suan Lin",
-      "year": "05",
-      "title": "Amazon EBS 推出 gp3a 與 io2a 類型的空間",
-      "url": "https://blog.gslin.org/archives/2026/12/03/13409/amazon-ebs-%e6%8e%a8%e5%87%ba-gp3a-%e8%88%87-io2a-%e9%a1%9e%e5%9e%8b%e7%9a%84%e7%a9%ba%e9%96%93/",
-      "date": "2026-12-03"
+      "title": "《九月九日忆山东兄弟》的押韵之处(很惊人)",
+      "url": "https://www.auiou.com/pub/2251",
+      "date": "2026-12-04"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "酒水免费",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-03-free-drinks.html",
-      "date": "2026-12-02"
+      "title": "林酸",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-05-Lin-Sour.html",
+      "date": "2026-12-04"
     }
   ],
-  "2011": [
+  "2010": [
     {
-      "name": "forecho",
-      "year": "11",
-      "title": "为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘",
-      "url": "https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html",
-      "date": "2026-12-03"
+      "name": "Jeray",
+      "year": "10",
+      "title": "镜头如故，老友依旧，卢村水库闲逛记",
+      "url": "https://hi.jeray.wang/L/232.html",
+      "date": "2026-12-04"
     }
   ],
   "2015": [
     {
       "name": "WordPress 知识宝库",
       "year": "15",
-      "title": "클라우드웨이즈 AI Website Builder 사용하여  워드프레스 블로그, 랜딩 페이지 만들기",
-      "url": "https://www.thewordcracker.com/basic/cloudways-ai-website-builder-guide/",
-      "date": "2026-12-03"
+      "title": "워드프레스 로그인 페이지 접속 시 Forbidden 오류가 발생하는 경우 해결 방법",
+      "url": "https://www.thewordcracker.com/intermediate/wordpress-login-forbidden-error-fix/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "胡东东",
+      "year": "15",
+      "title": "iOS崩溃日志查看",
+      "url": "https://hudd.cn/ios/1439.html",
+      "date": "2026-12-04"
     }
   ],
   "2017": [
     {
-      "name": "串串狗小刊",
+      "name": "碎言",
       "year": "17",
-      "title": "硬件即软件，未来采矿业是最终赢家！",
-      "url": "https://www.ccgxk.com/codeother/955.html",
-      "date": "2026-12-03"
+      "title": "用本地大模型实现博客垃圾评论检测接口",
+      "url": "https://www.suiyan.cc/blog/20261204212029",
+      "date": "2026-12-04"
     }
   ],
   "2019": [
     {
-      "name": "So!azy",
+      "name": "紫塞",
       "year": "19",
-      "title": "没有洗手间的饭店",
-      "url": "https://blog.solazy.me/20261203/",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "流情",
-      "year": "19",
-      "title": "关于找工作近况",
-      "url": "https://liuqingwushui.top/archives/214/",
-      "date": "2026-12-03"
+      "title": "“一地三区”发展战略，宽广如何重塑承德零售？",
+      "url": "https://zisai.com/posts/chengde-entrepreneurs-roundtable-2026/",
+      "date": "2026-12-04"
     }
   ],
   "2020": [
     {
-      "name": "我不是咕咕鸽",
+      "name": "HEMING",
       "year": "20",
-      "title": "把一堆邮箱收进自己的服务器！十分钟搭建一个带 AI 的自托管邮箱——DaMail｜好玩儿的Docker项目",
-      "url": "https://blog.laoda.de/archives/docker-compose-install-damail",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "孙振超",
-      "year": "20",
-      "title": "鼠标连点.ps1",
-      "url": "https://www.aqzx.com/blog/post/52.html",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "初然忆",
-      "year": "20",
-      "title": "第二本驾驶证",
-      "url": "https://www.imcry.vip/post/2026-12-3-1907/",
-      "date": "2026-12-03"
+      "title": "MoonVM Taiwan HiNet Dynamic Residential VPS",
+      "url": "https://heming.org/3375.html",
+      "date": "2026-12-04"
     }
   ],
   "2021": [
     {
-      "name": "WSH",
-      "year": "21",
-      "title": "今天是十二月三日，周四",
-      "url": "https://www.wsh233.cn/post/jin-tian-shi-shi-er-yue-san-ri-zhou-si",
-      "date": "2026-12-03"
-    },
-    {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-03：Wellows 2.0、Thrivea、readywhen",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-03",
-      "date": "2026-12-03"
+      "title": "Product Hunt 热榜 2026-12-04：hiCreator、Rook for Agent Assurance、CreateOS Sandbox OSS",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-04",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "WSH",
+      "year": "21",
+      "title": "还没到站吗",
+      "url": "https://www.wsh233.cn/post/还没到站吗",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "yveji",
+      "year": "21",
+      "title": "工业克苏鲁的注脚之一：电解铝",
+      "url": "https://www.yveji.com/Scenery/electrolytic-aluminium.html",
+      "date": "2026-12-04"
     }
   ],
   "2023": [
     {
-      "name": "枫林灯语",
+      "name": "鹿泽",
       "year": "23",
-      "title": "无用命途：名不副实小商品，电视节目BGM",
-      "url": "https://blog.mfwt.top/index.php/archives/1755/",
-      "date": "2026-12-03"
+      "title": "WordPress blocksy主题访客代码",
+      "url": "https://www.bailuze.com/26833.html",
+      "date": "2026-12-05"
     },
     {
-      "name": "兔哥",
+      "name": "小野",
       "year": "23",
-      "title": "付费 Emby 怎么选：我的主力是 UHDNow，附主流服务对比",
-      "url": "https://uuzi.net/paid-emby-buying-guide-uhdnow-review/",
-      "date": "2026-12-03"
+      "title": "给博客加了一个音乐播放器",
+      "url": "https://lb5.net/286.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "湘铭",
+      "year": "23",
+      "title": "平时习惯用 7ZIP 的朋友，抽空看一眼自己的版本。",
+      "url": "https://xiangming.site/1173.html",
+      "date": "2026-12-04"
     }
   ],
-  "2025": [
+  "2024": [
     {
-      "name": "Marcus",
-      "year": "25",
-      "title": "节日列车",
-      "url": "https://www.immarcus.com/blog/holiday-train",
-      "date": "2026-12-03"
+      "name": "姓王者",
+      "year": "24",
+      "title": "校园里下了一场没留住的雪",
+      "url": "https://xingwangzhe.fun/posts/campus-december-snow-20261203/",
+      "date": "2026-12-04"
     }
   ],
   "2026": [
     {
       "name": "Sheep5",
       "year": "26",
-      "title": "效率更高的写作方式：为什么我建议你使用语音输入写文章？",
-      "url": "https://sheep5.net/archives/26120315-1.html",
-      "date": "2026-12-03"
+      "title": "想写一本关于我的自传",
+      "url": "https://sheep5.net/archives/26120413.html",
+      "date": "2026-12-04"
     }
   ]
 };
