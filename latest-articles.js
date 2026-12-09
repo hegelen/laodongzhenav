@@ -1,17 +1,37 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-08 06:28:54
+// 抓取日期:  2026-12-09 04:08:00
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2004": [
+  "2000": [
     {
-      "name": "TonyBai",
-      "year": "04",
-      "title": "写了 10 多年 Go，我不得不承认：AI 时代 Rust 的增长最猛，但赢家却不是它",
-      "url": "https://tonybai.com/2026/12/08/ai-rewrites-software-world-rust-winner/",
-      "date": "2026-12-07"
-    },
+      "name": "Luca",
+      "year": "00",
+      "title": "随手练习",
+      "url": "https://wulujia.com/notes/sp-note-20261209-114302/",
+      "date": "2026-12-09"
+    }
+  ],
+  "2001": [
+    {
+      "name": "nc-show",
+      "year": "01",
+      "title": "【永恒的舞动】拔掉光纤那一刻，优雅第一次感到了害怕｜有声分镜剧",
+      "url": "https://nicrosoft.net/blog/2351/",
+      "date": "2026-12-08"
+    }
+  ],
+  "2002": [
+    {
+      "name": "seth",
+      "year": "02",
+      "title": "“You’re making a big mistake”",
+      "url": "https://seths.blog/2026/12/youre-making-a-big-mistake/",
+      "date": "2026-12-08"
+    }
+  ],
+  "2004": [
     {
       "name": "kaix.in",
       "year": "04",
@@ -22,148 +42,140 @@ const latestArticlesByYear = {
   ],
   "2005": [
     {
-      "name": "ACEVS",
+      "name": "云风",
       "year": "05",
-      "title": "碎片2026年12月8日",
-      "url": "https://acevs.com/5415/",
+      "title": "利用本地模型校对错别字",
+      "url": "https://blog.codingnow.com/2026/12/post.html",
       "date": "2026-12-08"
     },
     {
       "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "Linux 上本機攔截 TCP connection 的核心問題",
-      "url": "https://blog.gslin.org/archives/2026/12/08/13414/linux-%e4%b8%8a%e6%9c%ac%e6%a9%9f%e6%94%94%e6%88%aa-tcp-connection-%e7%9a%84%e6%a0%b8%e5%bf%83%e5%95%8f%e9%a1%8c/",
-      "date": "2026-12-08"
+      "title": "現在看起來應該是 Elliptic Curve Cryptography 的 Cryptanalysis 有進展了",
+      "url": "https://blog.gslin.org/archives/2026/12/09/13416/%e7%8f%be%e5%9c%a8%e7%9c%8b%e8%b5%b7%e4%be%86%e6%87%89%e8%a9%b2%e6%98%af-elliptic-curve-cryptography-%e7%9a%84-cryptanalysis-%e6%9c%89%e9%80%b2%e5%b1%95%e4%ba%86/",
+      "date": "2026-12-09"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "古法秘传",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-08-Secret-Ancient-Fomula.html",
-      "date": "2026-12-07"
+      "title": "地震仪",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-09-seismometer.html",
+      "date": "2026-12-08"
     }
   ],
-  "2008": [
+  "2007": [
     {
-      "name": "杜郎俊赏",
-      "year": "08",
-      "title": "我将半小时运维蒸馏成了一句话",
-      "url": "https://dujun.io/b31b4913-87f7-5185-b534-defef51e47cb.html",
-      "date": "2026-12-07"
+      "name": "朱小呆",
+      "year": "07",
+      "title": "上新｜2027 星座月历，开启兑换",
+      "url": "https://zhujay.com/talk/talk_detail.html?id=1305",
+      "date": "2026-12-08"
     }
   ],
   "2009": [
     {
-      "name": "欧雷流",
+      "name": "标点符",
       "year": "09",
-      "title": "自媒体「百日连更挑战」落败",
-      "url": "https://ourai.ws/posts/concluding-regaining-the-feel-for-getting-things-done-phase/",
-      "date": "2026-12-07"
+      "title": "Python 词频统计工具wordfreq",
+      "url": "https://www.biaodianfu.com/wordfreq/",
+      "date": "2026-12-08"
     },
     {
-      "name": "老刘",
+      "name": "张鑫旭",
       "year": "09",
-      "title": "读《有本事》",
-      "url": "https://www.iliu.org/posts/youbenshi/",
-      "date": "2026-12-07"
+      "title": "Loading Lazy懒加载终于可以用在音视频上啦",
+      "url": "https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/",
+      "date": "2026-12-08"
     }
   ],
-  "2012": [
+  "2013": [
     {
-      "name": "水拍石",
-      "year": "12",
-      "title": "资源型城市的GDP虚假“财富”",
-      "url": "https://www.leitao.cn/11683.html",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "郭晓力",
-      "year": "12",
-      "title": "一些小判断-20261207",
-      "url": "https://guoxiaoli.com/post/683.html",
-      "date": "2026-12-07"
+      "name": "小z",
+      "year": "13",
+      "title": "ZFM：一个零 WebView 的原生文件管理器，支持macOS / Windows",
+      "url": "https://blog.xiaoz.org/archives/23811",
+      "date": "2026-12-08"
     }
   ],
-  "2014": [
+  "2017": [
     {
-      "name": "孤斗",
-      "year": "14",
-      "title": "我迷恋不属于我的你",
-      "url": "https://d-d.design/single/20712",
-      "date": "2026-12-07"
+      "name": "碎言",
+      "year": "17",
+      "title": "是我不尊重，还是你不会尊重别人？",
+      "url": "https://www.suiyan.cc/blog/20261208184810",
+      "date": "2026-12-08"
     }
   ],
   "2019": [
     {
       "name": "凌飞",
       "year": "19",
-      "title": "理想国（二）",
-      "url": "https://www.llingfei.com/708.html",
-      "date": "2026-12-08"
+      "title": "从生产力、生产关系与分配制度看社会主义经济建设",
+      "url": "https://www.llingfei.com/710.html",
+      "date": "2026-12-09"
     }
   ],
   "2020": [
-    {
-      "name": "yihong0618",
-      "year": "20",
-      "title": "从错误中学习",
-      "url": "https://blog.yihong0618.me/posts/issue-326/",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "資工小廢物 - JN",
-      "year": "20",
-      "title": "自由書寫 | 上了 Yoon 的 Podcast",
-      "url": "https://blog.giveanornot.com/free-writing/",
-      "date": "2026-12-07"
-    },
     {
       "name": "Battle Le",
       "year": "20",
       "title": "Ricoh 理光 GR IV：一台极致「偏科」的口袋机",
       "url": "https://battlele.com/gr-4/",
       "date": "2026-12-08"
+    },
+    {
+      "name": "資工小廢物 - JN",
+      "year": "20",
+      "title": "JN 最近在幹嘛（20261208 更新）",
+      "url": "https://blog.giveanornot.com/now/20261208/",
+      "date": "2026-12-08"
     }
   ],
   "2021": [
     {
-      "name": "WSH",
-      "year": "21",
-      "title": "随想录VI",
-      "url": "https://www.wsh233.cn/post/随想录vi",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "Save The Web Project",
-      "year": "21",
-      "title": "Why Erasure Coding on Tape Is NOT a Category Error",
-      "url": "https://blog.save-web.org/blog/2026/12/08/why-erasure-coding-on-tape-is-not-a-category-error/",
-      "date": "2026-12-07"
-    },
-    {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-07：Mira、Ultramock、2026 Year in Code",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-07",
-      "date": "2026-12-07"
+      "title": "Product Hunt 热榜 2026-12-08：Featurebase、Human Context MCP、Gemini 4 Live & Live Translate",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-08",
+      "date": "2026-12-08"
     }
   ],
   "2023": [
     {
-      "name": "核桃",
+      "name": "Siwei Li",
       "year": "23",
-      "title": "周末闲游，赴一场午后的风与花",
-      "url": "https://www.htaoo.com/record/947.html",
-      "date": "2026-12-08"
-    },
+      "title": "常用科研抗体厂家整理",
+      "url": "https://siwei.li/common-research-antibody-vendors/",
+      "date": "2026-12-09"
+    }
+  ],
+  "2024": [
     {
-      "name": "鹿泽",
-      "year": "23",
-      "title": "小企业本地SEO：2026年Google优化指南",
-      "url": "https://www.bailuze.com/24807.html",
-      "date": "2026-12-08"
+      "name": "姓王者",
+      "year": "24",
+      "title": "我的站点不干净了",
+      "url": "https://xingwangzhe.fun/posts/my-site-isnt-clean/",
+      "date": "2026-12-09"
+    }
+  ],
+  "2025": [
+    {
+      "name": "Marcus",
+      "year": "25",
+      "title": "按时间写博客",
+      "url": "https://www.immarcus.com/blog/write-blog-within-time-slot",
+      "date": "2026-12-09"
+    }
+  ],
+  "2026": [
+    {
+      "name": "Sheep5",
+      "year": "26",
+      "title": "减肥真受罪",
+      "url": "https://sheep5.net/archives/26120911.html",
+      "date": "2026-12-09"
     }
   ]
 };
