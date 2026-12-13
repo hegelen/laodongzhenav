@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-12 10:13:28
+// 抓取日期:  2026-12-13 08:03:45
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,9 +8,9 @@ const latestArticlesByYear = {
     {
       "name": "Luca",
       "year": "00",
-      "title": "厌倦 Omarchy 回归安静发行版",
-      "url": "https://wulujia.com/notes/sp-note-20261212-140707/",
-      "date": "2026-12-12"
+      "title": "多看闲书电影厚积薄发",
+      "url": "https://wulujia.com/notes/sp-note-20261213-103134/",
+      "date": "2026-12-13"
     }
   ],
   "2002": [
@@ -24,76 +24,67 @@ const latestArticlesByYear = {
   ],
   "2004": [
     {
-      "name": "竹炉山房",
+      "name": "TonyBai",
       "year": "04",
-      "title": "主题Neon",
-      "url": "https://synyan.cn/t/64609",
-      "date": "2026-12-11"
+      "title": "AI 软件工厂长什么样？拆解 Open Factory Spec 和一座 Go 工厂",
+      "url": "https://tonybai.com/2026/12/13/ai-software-factory-open-factory-spec-codeaf/",
+      "date": "2026-12-12"
     },
     {
       "name": "我的天",
       "year": "04",
-      "title": "多种笔重复写一个字",
-      "url": "https://www.xlanda.net/posts/22681",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "TonyBai",
-      "year": "04",
-      "title": "Go 17:0 横扫 Rust？这份 AI 编程实测有点意外",
-      "url": "https://tonybai.com/2026/12/12/rust-vs-go-1m-loc-ai-coding-benchmark/",
-      "date": "2026-12-11"
+      "title": "中年大叔叫你借过一下",
+      "url": "https://www.xlanda.net/posts/22685",
+      "date": "2026-12-13"
     }
   ],
   "2005": [
     {
       "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "本地跑 Qwen4-35B-A3B",
-      "url": "https://blog.gslin.org/archives/2026/12/12/13419/%e6%9c%ac%e5%9c%b0%e8%b7%91-qwen4-35b-a3b/",
-      "date": "2026-12-12"
+      "title": "關掉 Android TV 一堆垃圾功能的方式：開 adb 然後讓 LLM 進去關",
+      "url": "https://blog.gslin.org/archives/2026/12/13/13422/%e9%97%9c%e6%8e%89-android-tv-%e4%b8%80%e5%a0%86%e5%9e%83%e5%9c%be%e5%8a%9f%e8%83%bd%e7%9a%84%e6%96%b9%e5%bc%8f%ef%bc%9a%e9%96%8b-adb-%e7%84%b6%e5%be%8c%e8%ae%93-llm-%e9%80%b2%e5%8e%bb%e9%97%9c/",
+      "date": "2026-12-13"
     },
     {
-      "name": "ACEVS",
+      "name": "王志勇",
       "year": "05",
-      "title": "碎片2026年12月12日",
-      "url": "https://acevs.com/5426/",
-      "date": "2026-12-12"
+      "title": "人生讨论(30)：种牙",
+      "url": "https://www.auiou.com/pub/2254",
+      "date": "2026-12-13"
     }
   ],
   "2006": [
     {
+      "name": "土木坛子",
+      "year": "06",
+      "title": "《超越百岁-长寿的科学与艺术》阅读笔记",
+      "url": "https://tumutanzi.com/archives/17668/",
+      "date": "2026-12-12"
+    },
+    {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "我的大学回忆-河西篇：毕业",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-12-graduation.html",
-      "date": "2026-12-12"
+      "title": "风骚律师s03e06",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-13-better-call-saul-s03e06.html",
+      "date": "2026-12-13"
     }
   ],
   "2007": [
     {
       "name": "朱小呆",
       "year": "07",
-      "title": "博客积分规则升级",
-      "url": "https://zhujay.com/talk/talk_detail.html?id=1306",
-      "date": "2026-12-11"
+      "title": "2027|新年宠粉福利预告",
+      "url": "https://zhujay.com/talk/talk_detail.html?id=1307",
+      "date": "2026-12-13"
     }
   ],
   "2011": [
     {
-      "name": "forecho",
+      "name": "唐巧",
       "year": "11",
-      "title": "价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则",
-      "url": "https://blog.forecho.com/price-action-rose-buy-sell-zones.html",
-      "date": "2026-12-11"
-    }
-  ],
-  "2013": [
-    {
-      "name": "林羽凡",
-      "year": "13",
-      "title": "企业Ai客服中，最重要的一点是及时“止损”",
-      "url": "https://www.linyufan.com/post/6171",
+      "title": "生命的选择 - 读《遥远的救世主》",
+      "url": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
       "date": "2026-12-12"
     }
   ],
@@ -101,18 +92,9 @@ const latestArticlesByYear = {
     {
       "name": "孤斗",
       "year": "14",
-      "title": "那个时候的我，还在我这里",
-      "url": "https://d-d.design/single/20717",
-      "date": "2026-12-11"
-    }
-  ],
-  "2015": [
-    {
-      "name": "WordPress 知识宝库",
-      "year": "15",
-      "title": "블로그스팟을 워드프레스로 옮기는 방법: BlogPort Migrator 사용법과 301 리디렉션 설정",
-      "url": "https://www.thewordcracker.com/intermediate/blogger-to-wordpress-migration-blogport-migrator/",
-      "date": "2026-12-11"
+      "title": "有些结果不必是目的",
+      "url": "https://d-d.design/single/20722",
+      "date": "2026-12-13"
     }
   ],
   "2017": [
@@ -124,29 +106,45 @@ const latestArticlesByYear = {
       "date": "2026-12-12"
     },
     {
-      "name": "串串狗小刊",
+      "name": "碎言",
       "year": "17",
-      "title": "2026 年 AI 现状报告",
-      "url": "https://www.ccgxk.com/961.html",
-      "date": "2026-12-11"
+      "title": "记录一次手动维修显卡的有趣过程。",
+      "url": "https://www.suiyan.cc/blog/20261213135316",
+      "date": "2026-12-13"
     }
   ],
   "2018": [
     {
-      "name": "云奚小屋",
+      "name": "游钓四方",
       "year": "18",
-      "title": "阅读点亮童年",
-      "url": "https://yxgoa.cn/index.php/archives/10/",
-      "date": "2026-12-11"
+      "title": "Miniflux Debug Notes",
+      "url": "https://blog.lhasa.icu/posts/technology/2026-12-13-miniflux-tombstone/",
+      "date": "2026-12-12"
+    }
+  ],
+  "2019": [
+    {
+      "name": "紫塞",
+      "year": "19",
+      "title": "十万播放量背后：一条买菜路线里的承德",
+      "url": "https://zisai.com/posts/two-routes-to-the-supermarket/",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "流情",
+      "year": "19",
+      "title": "2026年终总结",
+      "url": "https://liuqingwushui.top/archives/216/",
+      "date": "2026-12-12"
     }
   ],
   "2020": [
     {
-      "name": "資工小廢物 - JN",
+      "name": "Battle Le",
       "year": "20",
-      "title": "IndiePing 的新新功能！",
-      "url": "https://blog.giveanornot.com/indieping-filter/",
-      "date": "2026-12-11"
+      "title": "十年五车：我的公路车进阶之路",
+      "url": "https://battlele.com/my-five-road-bikes/",
+      "date": "2026-12-12"
     }
   ],
   "2021": [
@@ -158,22 +156,22 @@ const latestArticlesByYear = {
       "date": "2026-12-12"
     }
   ],
-  "2023": [
-    {
-      "name": "鹿泽",
-      "year": "23",
-      "title": "Naver SEO 优化：如何在韩国主流搜索引擎上排名？",
-      "url": "https://www.bailuze.com/24824.html",
-      "date": "2026-12-12"
-    }
-  ],
   "2025": [
     {
       "name": "Marcus",
       "year": "25",
-      "title": "自由不能当饭吃",
-      "url": "https://www.immarcus.com/blog/freedom-vs-food",
-      "date": "2026-12-12"
+      "title": "2026.12.13 博客阅读周荐 - Upxuu",
+      "url": "https://immarcus.com/blog/weekly-20261213",
+      "date": "2026-12-13"
+    }
+  ],
+  "2026": [
+    {
+      "name": "Sheep5",
+      "year": "26",
+      "title": "周末给姥爷过了生日",
+      "url": "https://sheep5.net/archives/26121314.html",
+      "date": "2026-12-13"
     }
   ]
 };
