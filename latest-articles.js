@@ -1,48 +1,41 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-15 14:43:28
+// 抓取日期:  2026-12-16 09:03:29
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2003": [
+  "2002": [
     {
-      "name": "王通",
-      "year": "03",
-      "title": "王通：六种思维方法，让你快速开悟",
-      "url": "https://www.ufoer.com/post/14849.html",
+      "name": "seth",
+      "year": "02",
+      "title": "The leverage ladder",
+      "url": "https://seths.blog/2026/12/the-leverage-ladder/",
       "date": "2026-12-15"
-    },
-    {
-      "name": "愆伏",
-      "year": "03",
-      "title": "我们说 AI 错了，到底是什么意思？",
-      "url": "https://www.tortorse.com/archives/what-do-we-mean-when-ai-is-wrong/",
-      "date": "2026-12-14"
     }
   ],
   "2004": [
     {
-      "name": "TonyBai",
-      "year": "04",
-      "title": "Rust 为什么把标准库拆成 core、alloc、std 三层？",
-      "url": "https://tonybai.com/2026/12/15/rust-reference-std-layering-core-alloc-std/",
-      "date": "2026-12-14"
-    },
-    {
       "name": "我的天",
       "year": "04",
-      "title": "家里的VCD机",
-      "url": "https://www.xlanda.net/posts/22689",
+      "title": "当年偶遇《大明星》",
+      "url": "https://www.xlanda.net/posts/22691",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "TonyBai",
+      "year": "04",
+      "title": "Harness 越来越薄：大模型正在吞掉软件工厂",
+      "url": "https://tonybai.com/2026/12/16/the-llm-eats-agentic-software-factory/",
       "date": "2026-12-15"
     }
   ],
   "2005": [
     {
-      "name": "Gea-Suan Lin",
+      "name": "ACEVS",
       "year": "05",
-      "title": "看起來不少人在推 Ed448 (如果 PQC 暫時不是個方向時)",
-      "url": "https://blog.gslin.org/archives/2026/12/15/13424/%e7%9c%8b%e8%b5%b7%e4%be%86%e4%b8%8d%e5%b0%91%e4%ba%ba%e5%9c%a8%e6%8e%a8-ed448-%e5%a6%82%e6%9e%9c-pqc-%e6%9a%ab%e6%99%82%e4%b8%8d%e6%98%af%e5%80%8b%e6%96%b9%e5%90%91%e6%99%82/",
-      "date": "2026-12-14"
+      "title": "谷situasian逢场作裔科学词薛定谔的亚裔",
+      "url": "https://acevs.com/5434/",
+      "date": "2026-12-16"
     },
     {
       "name": "王志勇",
@@ -50,23 +43,39 @@ const latestArticlesByYear = {
       "title": "更新提示：《真玄学心得(27)：真正的智能》新增",
       "url": "https://www.auiou.com/pub/10038",
       "date": "2026-12-15"
+    },
+    {
+      "name": "Gea-Suan Lin",
+      "year": "05",
+      "title": "VirtualBox 的項目似乎停滯了",
+      "url": "https://blog.gslin.org/archives/2026/12/16/13425/virtualbox-%e7%9a%84%e9%a0%85%e7%9b%ae%e4%bc%bc%e4%b9%8e%e5%81%9c%e6%bb%af%e4%ba%86/",
+      "date": "2026-12-15"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "AI八股文",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-15-AI-bagu.html",
+      "title": "戒断互助会",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-16-mutual-aidgroup.html",
+      "date": "2026-12-15"
+    }
+  ],
+  "2007": [
+    {
+      "name": "朱小呆",
+      "year": "07",
+      "title": "2026徽章猎人圆满收官，菲克触发双彩蛋",
+      "url": "https://zhujay.com/talk/talk_detail.html?id=1309",
       "date": "2026-12-15"
     }
   ],
   "2009": [
     {
-      "name": "老刘",
+      "name": "张鑫旭",
       "year": "09",
-      "title": "一场没有落下来的大雪",
-      "url": "https://www.iliu.org/posts/snow-that-did-not-fall/",
+      "title": "查漏补缺，今日学习CacheStorage和navigator.storage",
+      "url": "https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/",
       "date": "2026-12-15"
     }
   ],
@@ -74,49 +83,40 @@ const latestArticlesByYear = {
     {
       "name": "林羽凡",
       "year": "13",
-      "title": "经过几轮审核，我的小艺智能体“林羽凡笔记”终于审核通过了",
-      "url": "https://www.linyufan.com/post/6173",
-      "date": "2026-12-15"
+      "title": "为什么身边的人总更倾向于相信“外人”，而总是不相信自己身边的人，甚至亲人",
+      "url": "https://www.linyufan.com/post/6174",
+      "date": "2026-12-16"
     }
   ],
-  "2014": [
+  "2016": [
     {
-      "name": "缙哥哥",
-      "year": "14",
-      "title": "自制一款无广告的中国象棋，附安卓 apk 安装包",
-      "url": "https://www.dujin.org/23916.html",
+      "name": "弹霄博科",
+      "year": "16",
+      "title": "豆包手机下线系统级智能体：这下真的只剩手机了",
+      "url": "https://www.txisfine.cn/archives/249c5058.html",
       "date": "2026-12-15"
     }
   ],
   "2017": [
     {
-      "name": "串串狗小刊",
+      "name": "雨中野游",
       "year": "17",
-      "title": "Web出海之安全防火墙与雷池WAF",
-      "url": "https://www.ccgxk.com/966.html",
-      "date": "2026-12-15"
+      "title": "博客折腾悖论",
+      "url": "https://hqidi.com/232.html",
+      "date": "2026-12-16"
     },
     {
       "name": "碎言",
       "year": "17",
-      "title": "《白夜行》小说中性行为的一些疑问",
-      "url": "https://www.suiyan.cc/blog/20261215190429",
-      "date": "2026-12-15"
-    }
-  ],
-  "2019": [
-    {
-      "name": "So!azy",
-      "year": "19",
-      "title": "不承认，不代表不存在",
-      "url": "https://blog.solazy.me/20261214/",
-      "date": "2026-12-14"
+      "title": "Rust学习：初探",
+      "url": "https://www.suiyan.cc/blog/20261216154354",
+      "date": "2026-12-16"
     },
     {
-      "name": "吴诗涛",
-      "year": "19",
-      "title": "技术和商业",
-      "url": "https://shitao5.org/posts/tech-and-business/",
+      "name": "串串狗小刊",
+      "year": "17",
+      "title": "很让人放松的 AI 散步游戏，雨后青城山",
+      "url": "https://www.ccgxk.com/967.html",
       "date": "2026-12-15"
     }
   ],
@@ -127,9 +127,23 @@ const latestArticlesByYear = {
       "title": "Apple 礼品卡邮箱填错了怎么办：不打电话，在 Apple Store App 里找客服重发",
       "url": "https://blog.laoda.de/archives/apple-gift-card-wrong-email-resend",
       "date": "2026-12-15"
+    },
+    {
+      "name": "Z次元",
+      "year": "20",
+      "title": "无标题",
+      "url": "https://blog.ahzoo.cn/diary/",
+      "date": "2026-12-15"
     }
   ],
   "2021": [
+    {
+      "name": "老苏",
+      "year": "21",
+      "title": "那年的那只三花猫",
+      "url": "https://www.laosu.cc/archives/3423.html",
+      "date": "2026-12-16"
+    },
     {
       "name": "DevNow",
       "year": "21",
@@ -140,27 +154,11 @@ const latestArticlesByYear = {
   ],
   "2023": [
     {
-      "name": "兔哥",
-      "year": "23",
-      "title": "香港 Club SIM 过期还能用吗？实测 15 港币内地漫游流量与香港原生 IP 体验",
-      "url": "https://uuzi.net/club-sim-expired-sms-roaming-review/",
-      "date": "2026-12-15"
-    },
-    {
       "name": "鹿泽",
       "year": "23",
-      "title": "SpyFu：如何利用此工具进行SEO和PPC中的竞争分析？",
-      "url": "https://www.bailuze.com/24360.html",
-      "date": "2026-12-15"
-    }
-  ],
-  "2025": [
-    {
-      "name": "Marcus",
-      "year": "25",
-      "title": "再见了，电梯操作员",
-      "url": "https://immarcus.com/blog/bye-elevator-operator",
-      "date": "2026-12-15"
+      "title": "如何在不增加预算的情况下扩大SEO优化效果？",
+      "url": "https://www.bailuze.com/24857.html",
+      "date": "2026-12-16"
     }
   ],
   "2026": [
