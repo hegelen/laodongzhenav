@@ -1,32 +1,43 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-16 09:03:29
+// 抓取日期:  2026-12-17 00:59:26
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
+  "2000": [
+    {
+      "name": "Luca",
+      "year": "00",
+      "title": "重读tk旧文恰合当下推荐",
+      "url": "https://wulujia.com/notes/sp-note-20261216-232259/",
+      "date": "2026-12-16"
+    }
+  ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "The leverage ladder",
-      "url": "https://seths.blog/2026/12/the-leverage-ladder/",
-      "date": "2026-12-15"
+      "title": "What’s the interface?",
+      "url": "https://seths.blog/2026/12/whats-the-interface/",
+      "date": "2026-12-16"
+    }
+  ],
+  "2003": [
+    {
+      "name": "爱情在线",
+      "year": "03",
+      "title": "母亲",
+      "url": "https://aqzx.com/blog_view.asp?id=71",
+      "date": "2026-12-16"
     }
   ],
   "2004": [
     {
-      "name": "我的天",
-      "year": "04",
-      "title": "当年偶遇《大明星》",
-      "url": "https://www.xlanda.net/posts/22691",
-      "date": "2026-12-16"
-    },
-    {
       "name": "TonyBai",
       "year": "04",
-      "title": "Harness 越来越薄：大模型正在吞掉软件工厂",
-      "url": "https://tonybai.com/2026/12/16/the-llm-eats-agentic-software-factory/",
-      "date": "2026-12-15"
+      "title": "AI 写代码的时代，为什么古老的属性测试突然火了？",
+      "url": "https://tonybai.com/2026/12/17/ai-coding-era-property-based-testing/",
+      "date": "2026-12-16"
     }
   ],
   "2005": [
@@ -38,45 +49,36 @@ const latestArticlesByYear = {
       "date": "2026-12-16"
     },
     {
-      "name": "王志勇",
+      "name": "春田",
       "year": "05",
-      "title": "更新提示：《真玄学心得(27)：真正的智能》新增",
-      "url": "https://www.auiou.com/pub/10038",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Gea-Suan Lin",
-      "year": "05",
-      "title": "VirtualBox 的項目似乎停滯了",
-      "url": "https://blog.gslin.org/archives/2026/12/16/13425/virtualbox-%e7%9a%84%e9%a0%85%e7%9b%ae%e4%bc%bc%e4%b9%8e%e5%81%9c%e6%bb%af%e4%ba%86/",
-      "date": "2026-12-15"
+      "title": "１１０５．潜在意識を上手に使う",
+      "url": "http://kaikeimura.way-nifty.com/blog/2026/12/post-9d4118.html",
+      "date": "2026-12-16"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "戒断互助会",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-16-mutual-aidgroup.html",
-      "date": "2026-12-15"
+      "title": "祷告",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-17-pray.html",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "忘记了回忆",
+      "year": "06",
+      "title": "显示器",
+      "url": "https://ltmltm.cn/bk/1520.html",
+      "date": "2026-12-16"
     }
   ],
-  "2007": [
+  "2008": [
     {
-      "name": "朱小呆",
-      "year": "07",
-      "title": "2026徽章猎人圆满收官，菲克触发双彩蛋",
-      "url": "https://zhujay.com/talk/talk_detail.html?id=1309",
-      "date": "2026-12-15"
-    }
-  ],
-  "2009": [
-    {
-      "name": "张鑫旭",
-      "year": "09",
-      "title": "查漏补缺，今日学习CacheStorage和navigator.storage",
-      "url": "https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/",
-      "date": "2026-12-15"
+      "name": "四火的唠叨",
+      "year": "08",
+      "title": "聊聊 AI 时代里创作型职业的变革",
+      "url": "https://www.raychase.net/8383",
+      "date": "2026-12-16"
     }
   ],
   "2013": [
@@ -88,13 +90,13 @@ const latestArticlesByYear = {
       "date": "2026-12-16"
     }
   ],
-  "2016": [
+  "2015": [
     {
-      "name": "弹霄博科",
-      "year": "16",
-      "title": "豆包手机下线系统级智能体：这下真的只剩手机了",
-      "url": "https://www.txisfine.cn/archives/249c5058.html",
-      "date": "2026-12-15"
+      "name": "WordPress 知识宝库",
+      "year": "15",
+      "title": "모두의 AI는 살아남을까: 정부 주도 AI가 가진 구조적 한계",
+      "url": "https://www.thewordcracker.com/blog/moodu-ai-government-ai-structural-limitations/",
+      "date": "2026-12-16"
     }
   ],
   "2017": [
@@ -106,68 +108,68 @@ const latestArticlesByYear = {
       "date": "2026-12-16"
     },
     {
-      "name": "碎言",
+      "name": "串串狗小刊",
       "year": "17",
-      "title": "Rust学习：初探",
-      "url": "https://www.suiyan.cc/blog/20261216154354",
+      "title": "AI 模型破解了加密算法？放心，没那么严重！",
+      "url": "https://www.ccgxk.com/968.html",
       "date": "2026-12-16"
     },
     {
-      "name": "串串狗小刊",
+      "name": "碎言",
       "year": "17",
-      "title": "很让人放松的 AI 散步游戏，雨后青城山",
-      "url": "https://www.ccgxk.com/967.html",
-      "date": "2026-12-15"
+      "title": "Rust学习笔记：基础入门（对比 Python / JavaScript）",
+      "url": "https://www.suiyan.cc/blog/20261216213129",
+      "date": "2026-12-16"
+    }
+  ],
+  "2018": [
+    {
+      "name": "云奚小屋",
+      "year": "18",
+      "title": "公益，让世界更温暖",
+      "url": "https://yxgoa.cn/index.php/archives/13/",
+      "date": "2026-12-16"
     }
   ],
   "2020": [
     {
-      "name": "我不是咕咕鸽",
+      "name": "初然忆",
       "year": "20",
-      "title": "Apple 礼品卡邮箱填错了怎么办：不打电话，在 Apple Store App 里找客服重发",
-      "url": "https://blog.laoda.de/archives/apple-gift-card-wrong-email-resend",
-      "date": "2026-12-15"
+      "title": "复联五？看的我非常恼火！",
+      "url": "https://www.imcry.vip/post/2026-12-16-2040/",
+      "date": "2026-12-16"
     },
     {
-      "name": "Z次元",
+      "name": "我不是咕咕鸽",
       "year": "20",
-      "title": "无标题",
-      "url": "https://blog.ahzoo.cn/diary/",
-      "date": "2026-12-15"
+      "title": "我是怎么低成本给 Claude 准备固定出口 IP 的",
+      "url": "https://blog.laoda.de/archives/claude-fixed-exit-ip",
+      "date": "2026-12-16"
     }
   ],
   "2021": [
     {
-      "name": "老苏",
+      "name": "DevNow",
       "year": "21",
-      "title": "那年的那只三花猫",
-      "url": "https://www.laosu.cc/archives/3423.html",
+      "title": "Product Hunt 热榜 2026-12-16：Karpo Land、Krisp Voice Isolation API、tiun Revenue Agent",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-16",
       "date": "2026-12-16"
     },
     {
-      "name": "DevNow",
+      "name": "老苏",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-15：own.page 2.0、PixVerse V7、DFIRST",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-15",
-      "date": "2026-12-15"
+      "title": "如何看懂乙型肝炎病毒DNA定量检测报告",
+      "url": "https://www.laosu.cc/archives/3427.html",
+      "date": "2026-12-16"
     }
   ],
   "2023": [
     {
       "name": "鹿泽",
       "year": "23",
-      "title": "如何在不增加预算的情况下扩大SEO优化效果？",
-      "url": "https://www.bailuze.com/24857.html",
-      "date": "2026-12-16"
-    }
-  ],
-  "2026": [
-    {
-      "name": "Sheep5",
-      "year": "26",
-      "title": "我对博客和写作的看法",
-      "url": "https://sheep5.net/archives/26121521.html",
-      "date": "2026-12-15"
+      "title": "小企业SEO完整指南",
+      "url": "https://www.bailuze.com/24858.html",
+      "date": "2026-12-17"
     }
   ]
 };
