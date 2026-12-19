@@ -1,111 +1,102 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-18 22:47:47
+// 抓取日期:  2026-12-19 22:06:35
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
+  "2000": [
+    {
+      "name": "Luca",
+      "year": "00",
+      "title": "2026年片单汇总疑未上班",
+      "url": "https://wulujia.com/notes/sp-note-20261219-115158/",
+      "date": "2026-12-19"
+    }
+  ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "Information density",
-      "url": "https://seths.blog/2026/12/information-density-2/",
-      "date": "2026-12-18"
-    }
-  ],
-  "2003": [
-    {
-      "name": "王通",
-      "year": "03",
-      "title": "王通：你只需要1000铁杆粉丝，就可以活的很逍遥",
-      "url": "https://www.ufoer.com/post/14909.html",
-      "date": "2026-12-18"
+      "title": "Your greatest teacher",
+      "url": "https://seths.blog/2026/12/your-greatest-teacher/",
+      "date": "2026-12-19"
     }
   ],
   "2004": [
     {
-      "name": "竹炉山房",
+      "name": "TonyBai",
       "year": "04",
-      "title": "别介",
-      "url": "https://synyan.cn/t/64710",
-      "date": "2026-12-18"
+      "title": "Anthropic 造了一门给 AI 写的编程语言，人类还需要学吗？",
+      "url": "https://tonybai.com/2026/12/19/anthropic-rattle-programming-language-for-ai-agents/",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "我的天",
+      "year": "04",
+      "title": "从正版CD到X档案",
+      "url": "https://www.xlanda.net/posts/22697",
+      "date": "2026-12-19"
     }
   ],
   "2005": [
     {
-      "name": "Gea-Suan Lin",
-      "year": "05",
-      "title": "Mistral 丟出兩個看起來很猛的模型 Mistral 5 Nano 與 Mistral 5 Flash",
-      "url": "https://blog.gslin.org/archives/2026/12/18/13429/mistral-%e4%b8%9f%e5%87%ba%e5%85%a9%e5%80%8b%e7%9c%8b%e8%b5%b7%e4%be%86%e5%be%88%e7%8c%9b%e7%9a%84%e6%a8%a1%e5%9e%8b-mistral-5-nano-%e8%88%87-mistral-5-flash/",
-      "date": "2026-12-18"
-    },
-    {
       "name": "ACEVS",
       "year": "05",
-      "title": "碎片2026年12月18日",
-      "url": "https://acevs.com/5438/",
-      "date": "2026-12-18"
+      "title": "回合制游戏看法",
+      "url": "https://acevs.com/5440/",
+      "date": "2026-12-19"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "诗社",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-18-poetry-club.html",
-      "date": "2026-12-17"
+      "title": "风骚律师s03e07",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-19-better-call-saul-s03e07.html",
+      "date": "2026-12-19"
     }
   ],
-  "2010": [
+  "2008": [
     {
-      "name": "lilydjwg",
-      "year": "10",
-      "title": "\n        Gemini 4 H根本不会写Rust——记bpv短暂的一生\n      ",
-      "url": "https://blog.lilydjwg.me/posts/217061.html",
-      "date": "2026-12-18"
+      "name": "杜郎俊赏",
+      "year": "08",
+      "title": "杭州初雪",
+      "url": "https://dujun.io/1669aa39-47bd-5b68-af14-ab89e924033d.html",
+      "date": "2026-12-19"
     }
   ],
-  "2011": [
+  "2009": [
     {
-      "name": "灵尘居",
-      "year": "11",
-      "title": "安娜的档案（Anna’s Archive）停运了",
-      "url": "https://lingchenzi.com/2026/12/9460.html",
-      "date": "2026-12-18"
-    }
-  ],
-  "2012": [
-    {
-      "name": "水拍石",
-      "year": "12",
-      "title": "风雪夜等他",
-      "url": "https://www.leitao.cn/11705.html",
-      "date": "2026-12-18"
-    }
-  ],
-  "2014": [
-    {
-      "name": "孤斗",
-      "year": "14",
-      "title": "消费遗憾",
-      "url": "https://d-d.design/single/20733",
-      "date": "2026-12-18"
+      "name": "1900的灯泡店",
+      "year": "09",
+      "title": "12月读书",
+      "url": "https://1900.live/12yue-du-shu/",
+      "date": "2026-12-19"
     }
   ],
   "2017": [
     {
-      "name": "秋风于渭水",
-      "year": "17",
-      "title": "碎碎谈 · 12月18日 18:19",
-      "url": "https://www.tjsky.net/shuoshuo/af3c3a9brb3r9qmkodcy5f",
-      "date": "2026-12-18"
-    },
-    {
       "name": "串串狗小刊",
       "year": "17",
-      "title": "美国诞生 AI 新职业！",
-      "url": "https://www.ccgxk.com/970.html",
-      "date": "2026-12-18"
+      "title": "Cloudflare 发布了 2026 年的互联网报告",
+      "url": "https://www.ccgxk.com/971.html",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "雨中野游",
+      "year": "17",
+      "title": "博客服务器稳定在线 888 天",
+      "url": "https://hqidi.com/233.html",
+      "date": "2026-12-19"
+    }
+  ],
+  "2018": [
+    {
+      "name": "TendCode",
+      "year": "18",
+      "title": "一次做减法的博客重构：从 Django + MySQL 到 Go + SQLite",
+      "url": "https://tendcode.com/subject/article/blog-refactor-go-sqlite/",
+      "date": "2026-12-19"
     }
   ],
   "2019": [
@@ -113,63 +104,74 @@ const latestArticlesByYear = {
       "name": "jdeal",
       "year": "19",
       "title": "片刻・Jdeal 发布了一条新动态~",
-      "url": "https://www.jdeal.cn/cross.html#5343",
-      "date": "2026-12-18"
+      "url": "https://www.jdeal.cn/cross.html#5389",
+      "date": "2026-12-19"
+    }
+  ],
+  "2020": [
+    {
+      "name": "yihong0618",
+      "year": "20",
+      "title": "来 DOTA",
+      "url": "https://blog.yihong0618.me/posts/issue-348/",
+      "date": "2026-12-19"
     }
   ],
   "2021": [
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-18：LayerPx、Ateve、Vocci",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-18",
-      "date": "2026-12-18"
+      "title": "Product Hunt 热榜 2026-12-19：Agentcall、Revolte 2.0、Inflow AI",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-19",
+      "date": "2026-12-19"
     },
     {
-      "name": "WSH",
+      "name": "老苏",
       "year": "21",
-      "title": "百丈岭徒步寻雾凇",
-      "url": "https://www.wsh233.cn/post/百丈岭徒步寻雾凇",
-      "date": "2026-12-17"
+      "title": "免疫治疗选药，先分清受体和配体",
+      "url": "https://www.laosu.cc/archives/3431.html",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Save The Web Project",
+      "year": "21",
+      "title": "软盘考古学：如何存档软盘",
+      "url": "https://blog.save-web.org/blog/2026/12/19/floppy-archaeology-how-to/",
+      "date": "2026-12-19"
     }
   ],
   "2023": [
     {
-      "name": "湘铭",
-      "year": "23",
-      "title": "被盯上了？",
-      "url": "https://xiangming.site/1229.html",
-      "date": "2026-12-18"
-    },
-    {
-      "name": "无敌",
-      "year": "23",
-      "title": "Cloudflare AI Search 实战：从博客知识库搭建到实际应用",
-      "url": "https://blog.tangwudi.com/technology/homedatacenter14860/",
-      "date": "2026-12-18"
-    },
-    {
-      "name": "枫林灯语",
-      "year": "23",
-      "title": "2026 年终总结 与 回忆录",
-      "url": "https://blog.mfwt.top/index.php/archives/1814/",
-      "date": "2026-12-18"
-    },
-    {
       "name": "鹿泽",
       "year": "23",
-      "title": "2026年12月16日谷歌决定，未登录用户只能查看前三页搜索结果",
-      "url": "https://www.bailuze.com/26939.html",
-      "date": "2026-12-18"
+      "title": "图片SEO终极实战指南：从性能交付到AI多模态排名的全链路优化策略",
+      "url": "https://www.bailuze.com/24884.html",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Siwei Li",
+      "year": "23",
+      "title": "途锐免费刷全屏无线 CarPlay 和仪表地图",
+      "url": "https://siwei.li/touareg-mh2p-fullscreen-wireless-carplay/",
+      "date": "2026-12-19"
     }
   ],
   "2025": [
     {
       "name": "Marcus",
       "year": "25",
-      "title": "世界上最危险的人 - Dario Amodei",
-      "url": "https://immarcus.com/blog/person-in-greatest-peril-dario-amodei",
-      "date": "2026-12-18"
+      "title": "重构家庭服务器进行时",
+      "url": "https://immarcus.com/blog/refactoring-home-lab",
+      "date": "2026-12-19"
+    }
+  ],
+  "2026": [
+    {
+      "name": "Sheep5",
+      "year": "26",
+      "title": "电动车仪表坏了还能骑吗？一次真实维修记录",
+      "url": "https://sheep5.net/archives/26121916.html",
+      "date": "2026-12-19"
     }
   ]
 };
