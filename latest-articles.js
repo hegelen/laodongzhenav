@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-19 22:06:35
+// 抓取日期:  2026-12-20 22:21:03
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,170 +8,170 @@ const latestArticlesByYear = {
     {
       "name": "Luca",
       "year": "00",
-      "title": "2026年片单汇总疑未上班",
-      "url": "https://wulujia.com/notes/sp-note-20261219-115158/",
-      "date": "2026-12-19"
+      "title": "安全日清单",
+      "url": "https://wulujia.com/checklists/security-day/",
+      "date": "2026-12-20"
+    }
+  ],
+  "2001": [
+    {
+      "name": "nc-show",
+      "year": "01",
+      "title": "写在言泉输入法项目启动一周年",
+      "url": "https://nicrosoft.net/blog/2354/",
+      "date": "2026-12-20"
     }
   ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "Your greatest teacher",
-      "url": "https://seths.blog/2026/12/your-greatest-teacher/",
-      "date": "2026-12-19"
+      "title": "And all the things that come with it",
+      "url": "https://seths.blog/2026/12/and-all-the-things-that-come-with-it/",
+      "date": "2026-12-20"
     }
   ],
   "2004": [
     {
       "name": "TonyBai",
       "year": "04",
-      "title": "Anthropic 造了一门给 AI 写的编程语言，人类还需要学吗？",
-      "url": "https://tonybai.com/2026/12/19/anthropic-rattle-programming-language-for-ai-agents/",
-      "date": "2026-12-19"
+      "title": "GitHub 爆火 4 万 Star！ARTEX 这个 Go 项目让 AI 自己做渗透测试",
+      "url": "https://tonybai.com/2026/12/20/artex-go-autonomous-ai-penetration-testing/",
+      "date": "2026-12-20"
+    },
+    {
+      "name": "kaix.in",
+      "year": "04",
+      "title": "睡好觉；拉好屎",
+      "url": "https://kaix.in/2026/1220/",
+      "date": "2026-12-20"
     },
     {
       "name": "我的天",
       "year": "04",
-      "title": "从正版CD到X档案",
-      "url": "https://www.xlanda.net/posts/22697",
-      "date": "2026-12-19"
+      "title": "即将别了，智谷",
+      "url": "https://www.xlanda.net/posts/22700",
+      "date": "2026-12-20"
     }
   ],
   "2005": [
     {
       "name": "ACEVS",
       "year": "05",
-      "title": "回合制游戏看法",
-      "url": "https://acevs.com/5440/",
-      "date": "2026-12-19"
+      "title": "脱单网络游戏相关",
+      "url": "https://acevs.com/5442/",
+      "date": "2026-12-20"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "风骚律师s03e07",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-19-better-call-saul-s03e07.html",
-      "date": "2026-12-19"
+      "title": "风骚律师s03e08",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-20-better-call-saul-s03e08.html",
+      "date": "2026-12-20"
     }
   ],
   "2008": [
     {
-      "name": "杜郎俊赏",
+      "name": "有氧呼吸",
       "year": "08",
-      "title": "杭州初雪",
-      "url": "https://dujun.io/1669aa39-47bd-5b68-af14-ab89e924033d.html",
-      "date": "2026-12-19"
+      "title": "域名又涨价了",
+      "url": "https://www.oxy.one/2026/12/blog-post.html",
+      "date": "2026-12-20"
     }
   ],
-  "2009": [
+  "2014": [
     {
-      "name": "1900的灯泡店",
-      "year": "09",
-      "title": "12月读书",
-      "url": "https://1900.live/12yue-du-shu/",
-      "date": "2026-12-19"
+      "name": "孤斗",
+      "year": "14",
+      "title": "九点之前，拯救世界",
+      "url": "https://d-d.design/single/20739",
+      "date": "2026-12-20"
+    }
+  ],
+  "2015": [
+    {
+      "name": "WordPress 知识宝库",
+      "year": "15",
+      "title": "PHP 보안 패치 총정리: 워드프레스 지금 확인할 것",
+      "url": "https://www.thewordcracker.com/basic/php-security-update-php2shell-phpaftershell-wordpress/",
+      "date": "2026-12-20"
     }
   ],
   "2017": [
     {
-      "name": "串串狗小刊",
+      "name": "碎言",
       "year": "17",
-      "title": "Cloudflare 发布了 2026 年的互联网报告",
-      "url": "https://www.ccgxk.com/971.html",
-      "date": "2026-12-19"
+      "title": "吐槽《原神》以及回忆那些年的游戏情怀",
+      "url": "https://suiyan.cc/blog/20261220173328",
+      "date": "2026-12-20"
     },
     {
-      "name": "雨中野游",
+      "name": "王叨叨",
       "year": "17",
-      "title": "博客服务器稳定在线 888 天",
-      "url": "https://hqidi.com/233.html",
-      "date": "2026-12-19"
+      "title": "祭岳母李氏太君文",
+      "url": "https://wangdaodao.com/20261220/1691.html",
+      "date": "2026-12-20"
     }
   ],
   "2018": [
     {
       "name": "TendCode",
       "year": "18",
-      "title": "一次做减法的博客重构：从 Django + MySQL 到 Go + SQLite",
-      "url": "https://tendcode.com/subject/article/blog-refactor-go-sqlite/",
-      "date": "2026-12-19"
-    }
-  ],
-  "2019": [
-    {
-      "name": "jdeal",
-      "year": "19",
-      "title": "片刻・Jdeal 发布了一条新动态~",
-      "url": "https://www.jdeal.cn/cross.html#5389",
-      "date": "2026-12-19"
+      "title": "AI 大模型周榜 · 2026.12.16–12.22",
+      "url": "https://tendcode.com/subject/article/ai-weekly-20261222/",
+      "date": "2026-12-20"
     }
   ],
   "2020": [
     {
-      "name": "yihong0618",
+      "name": "初然忆",
       "year": "20",
-      "title": "来 DOTA",
-      "url": "https://blog.yihong0618.me/posts/issue-348/",
-      "date": "2026-12-19"
+      "title": "唯独剩下脚",
+      "url": "https://www.imcry.vip/post/2026-12-20-2032/",
+      "date": "2026-12-20"
     }
   ],
   "2021": [
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-19：Agentcall、Revolte 2.0、Inflow AI",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-19",
-      "date": "2026-12-19"
+      "title": "Product Hunt 热榜 2026-12-20：polystatus.dev、Botato、Agentrail",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-20",
+      "date": "2026-12-20"
     },
     {
-      "name": "老苏",
+      "name": "WSH",
       "year": "21",
-      "title": "免疫治疗选药，先分清受体和配体",
-      "url": "https://www.laosu.cc/archives/3431.html",
-      "date": "2026-12-19"
-    },
-    {
-      "name": "Save The Web Project",
-      "year": "21",
-      "title": "软盘考古学：如何存档软盘",
-      "url": "https://blog.save-web.org/blog/2026/12/19/floppy-archaeology-how-to/",
-      "date": "2026-12-19"
+      "title": "随想录vii",
+      "url": "https://www.wsh233.cn/post/随想录vii",
+      "date": "2026-12-20"
     }
   ],
   "2023": [
     {
-      "name": "鹿泽",
+      "name": "湘铭",
       "year": "23",
-      "title": "图片SEO终极实战指南：从性能交付到AI多模态排名的全链路优化策略",
-      "url": "https://www.bailuze.com/24884.html",
-      "date": "2026-12-19"
+      "title": "又一次被震惊到了！",
+      "url": "https://xiangming.site/1235.html",
+      "date": "2026-12-20"
     },
     {
-      "name": "Siwei Li",
+      "name": "枫林灯语",
       "year": "23",
-      "title": "途锐免费刷全屏无线 CarPlay 和仪表地图",
-      "url": "https://siwei.li/touareg-mh2p-fullscreen-wireless-carplay/",
-      "date": "2026-12-19"
+      "title": "又见经典：呼兰河旁的孤影",
+      "url": "https://blog.mfwt.top/index.php/archives/1831/",
+      "date": "2026-12-20"
     }
   ],
   "2025": [
     {
       "name": "Marcus",
       "year": "25",
-      "title": "重构家庭服务器进行时",
-      "url": "https://immarcus.com/blog/refactoring-home-lab",
-      "date": "2026-12-19"
-    }
-  ],
-  "2026": [
-    {
-      "name": "Sheep5",
-      "year": "26",
-      "title": "电动车仪表坏了还能骑吗？一次真实维修记录",
-      "url": "https://sheep5.net/archives/26121916.html",
-      "date": "2026-12-19"
+      "title": "临近圣诞的周末流水帐",
+      "url": "https://immarcus.com/blog/week-before-xmas",
+      "date": "2026-12-20"
     }
   ]
 };
