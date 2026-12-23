@@ -1,173 +1,175 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-22 23:52:54
+// 抓取日期:  2026-12-23 23:51:00
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
+  "2000": [
+    {
+      "name": "Luca",
+      "year": "00",
+      "title": "两年前放弃的业务有人做成了",
+      "url": "https://wulujia.com/notes/sp-note-20261224-070454/",
+      "date": "2026-12-23"
+    }
+  ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "When it breaks…",
-      "url": "https://seths.blog/2026/12/when-it-breaks/",
-      "date": "2026-12-22"
+      "title": "Moving up the hierarchy",
+      "url": "https://seths.blog/2026/12/moving-up-the-hierarchy/",
+      "date": "2026-12-23"
     }
   ],
   "2004": [
     {
-      "name": "小陈故事",
+      "name": "竹炉山房",
       "year": "04",
-      "title": "全员AI之后",
-      "url": "https://www.chener.net/archives/allinai/",
-      "date": "2026-12-22"
+      "title": "筑底or下探",
+      "url": "https://synyan.cn/t/64723",
+      "date": "2026-12-23"
     },
     {
-      "name": "TonyBai",
+      "name": "龙哥",
       "year": "04",
-      "title": "Go 性能分析迎来新视角：CPU Profile 也要懂 Latency 了！",
-      "url": "https://tonybai.com/2026/12/23/go-latency-profiling-runtime-pprof/",
-      "date": "2026-12-22"
+      "title": "博客联盟大幅升级",
+      "url": "https://long.ge/18116.html",
+      "date": "2026-12-23"
     }
   ],
   "2005": [
     {
-      "name": "ACEVS",
+      "name": "王志勇",
       "year": "05",
-      "title": "机箱风扇噪音大了",
-      "url": "https://acevs.com/5446/",
-      "date": "2026-12-22"
-    },
-    {
-      "name": "云风",
-      "year": "05",
-      "title": "在 soluna 上的一些工作",
-      "url": "https://blog.codingnow.com/2026/12/soluna.html",
-      "date": "2026-12-22"
+      "title": "夜晚靓歌(15)：肤色和发型/完美的女神音色",
+      "url": "https://www.auiou.com/pub/2258",
+      "date": "2026-12-23"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "万幸",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-23-lucky.html",
-      "date": "2026-12-22"
+      "title": "车祸",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-24-dads-car-accident.html",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "忘记了回忆",
+      "year": "06",
+      "title": "记录",
+      "url": "https://ltmltm.cn/bk/1523.html",
+      "date": "2026-12-23"
     }
   ],
   "2008": [
     {
-      "name": "河马",
+      "name": "杜郎俊赏",
       "year": "08",
-      "title": "Openresty官方增加了Debian13",
-      "url": "https://www.iamhippo.com/2026-12/1985.html",
-      "date": "2026-12-22"
+      "title": "我有两个女儿",
+      "url": "https://dujun.io/i-have-two-daughters.html",
+      "date": "2026-12-23"
     }
   ],
   "2009": [
     {
-      "name": "标点符",
+      "name": "1900的灯泡店",
       "year": "09",
-      "title": "Flask学习之create_app()详解",
-      "url": "https://www.biaodianfu.com/flask-create_app/",
-      "date": "2026-12-22"
+      "title": "测试",
+      "url": "https://1900.live/post-20261223-113023-88c3418d/",
+      "date": "2026-12-23"
     }
   ],
-  "2011": [
+  "2012": [
     {
-      "name": "forecho",
-      "year": "11",
-      "title": "从 Al Brooks 到 Rose：价格行为剥头皮规则、2 分钟双均线打法与 15 秒实盘拆解",
-      "url": "https://blog.forecho.com/al-brooks-rose-scalping-and-2-minute-chart-guide.html",
-      "date": "2026-12-22"
+      "name": "看川",
+      "year": "12",
+      "title": "抖音推出的「兴趣卡」，我花一天摸明白了",
+      "url": "https://kanchuan.com/blog/246",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "水拍石",
+      "year": "12",
+      "title": "2026年小结",
+      "url": "https://www.leitao.cn/11716.html",
+      "date": "2026-12-23"
     }
   ],
-  "2014": [
+  "2013": [
     {
-      "name": "孤斗",
-      "year": "14",
-      "title": "写在 2027 年新年之前",
-      "url": "https://d-d.design/single/20746",
-      "date": "2026-12-22"
-    }
-  ],
-  "2015": [
-    {
-      "name": "WordPress 知识宝库",
-      "year": "15",
-      "title": "블로그 글을 텔레그램 채널로 알리는 방법과 채널 모음 사이트 활용",
-      "url": "https://www.thewordcracker.com/blog/telegram-cchannel-directories-for-blog-promotion/",
-      "date": "2026-12-22"
+      "name": "林羽凡",
+      "year": "13",
+      "title": "我被Ai彻底搞废了，我的LinyufanMarkdownEditorTs编辑器增加了8类图表，可以渲染音乐五线谱，渲染流程图、时序图等",
+      "url": "https://www.linyufan.com/post/6180",
+      "date": "2026-12-23"
     }
   ],
   "2017": [
     {
-      "name": "zj",
+      "name": "碎言",
       "year": "17",
-      "title": "让ai给我写封信",
-      "url": "http://www.zjhuiwan.cn/info/20261222/5224442490799366.html",
-      "date": "2026-12-22"
+      "title": "丙午这一年",
+      "url": "https://suiyan.cc/blog/20261223093450",
+      "date": "2026-12-23"
     },
     {
       "name": "串串狗小刊",
       "year": "17",
-      "title": "Web 出海之聊聊 AI 视频流行词站",
-      "url": "https://www.ccgxk.com/codeother/974.html",
-      "date": "2026-12-22"
-    },
+      "title": "Web 出海之多逛万兴的博客能发现新机会",
+      "url": "https://www.ccgxk.com/codeother/976.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "2019": [
     {
-      "name": "碎言",
-      "year": "17",
-      "title": "最近大家好像都在折腾博客的一些细节",
-      "url": "https://suiyan.cc/blog/20261222083059",
-      "date": "2026-12-22"
+      "name": "So!azy",
+      "year": "19",
+      "title": "救场的代价",
+      "url": "https://blog.solazy.me/20261223/",
+      "date": "2026-12-23"
     }
   ],
   "2020": [
     {
-      "name": "Z次元",
+      "name": "优世界",
       "year": "20",
-      "title": "推理模型时代，如何写出好提示词",
-      "url": "https://blog.ahzoo.cn/p/6504845/",
-      "date": "2026-12-22"
+      "title": "编译了一套写作App",
+      "url": "https://usj.cc/20261223225220.html",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "HEMING",
+      "year": "20",
+      "title": "PPFlight LIFT S3+ CN2GIA/9929/CMIN2",
+      "url": "https://heming.org/3559.html",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "資工小廢物 - JN",
+      "year": "20",
+      "title": "自由就是不自由，不自由就是自由",
+      "url": "https://blog.giveanornot.com/rotten-threads/",
+      "date": "2026-12-23"
     }
   ],
   "2021": [
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-22：Take Take Take、Raycast Agents、Koji",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-22",
-      "date": "2026-12-22"
+      "title": "Product Hunt 热榜 2026-12-23：Shop Honestly、Claude Opus 5.6、Recupra",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-23",
+      "date": "2026-12-23"
     }
   ],
   "2023": [
     {
-      "name": "湘铭",
-      "year": "23",
-      "title": "冬至小确幸！",
-      "url": "https://xiangming.site/1237.html",
-      "date": "2026-12-22"
-    },
-    {
       "name": "鹿泽",
       "year": "23",
-      "title": "初创企业的SEO：首先该做什么（以及该忽略什么）",
-      "url": "https://www.bailuze.com/24919.html",
-      "date": "2026-12-22"
-    },
-    {
-      "name": "枫林灯语",
-      "year": "23",
-      "title": "AI 在代替人类来管站、阅读与留言吗？",
-      "url": "https://blog.mfwt.top/index.php/archives/1838/",
-      "date": "2026-12-22"
-    },
-    {
-      "name": "兔哥",
-      "year": "23",
-      "title": "iPhone 上 Telegram 和 X 收不到推送通知的原因与解决方法",
-      "url": "https://uuzi.net/iphone-telegram-x-push-notifications-fix/",
-      "date": "2026-12-22"
+      "title": "为什么语义SEO比关键词排名更重要？",
+      "url": "https://www.bailuze.com/24921.html",
+      "date": "2026-12-23"
     }
   ]
 };
