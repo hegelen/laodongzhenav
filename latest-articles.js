@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-23 23:51:00
+// 抓取日期:  2026-12-24 23:31:03
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,168 +8,166 @@ const latestArticlesByYear = {
     {
       "name": "Luca",
       "year": "00",
-      "title": "两年前放弃的业务有人做成了",
-      "url": "https://wulujia.com/notes/sp-note-20261224-070454/",
-      "date": "2026-12-23"
+      "title": "知识星球桌面版成创作者工作台",
+      "url": "https://wulujia.com/notes/sp-note-20261224-191549/",
+      "date": "2026-12-24"
     }
   ],
-  "2002": [
+  "2003": [
     {
-      "name": "seth",
-      "year": "02",
-      "title": "Moving up the hierarchy",
-      "url": "https://seths.blog/2026/12/moving-up-the-hierarchy/",
-      "date": "2026-12-23"
+      "name": "王通",
+      "year": "03",
+      "title": "王通：公众号付费文章赚钱的5个实战步骤",
+      "url": "https://www.ufoer.com/post/14922.html",
+      "date": "2026-12-24"
     }
   ],
   "2004": [
     {
-      "name": "竹炉山房",
+      "name": "TonyBai",
       "year": "04",
-      "title": "筑底or下探",
-      "url": "https://synyan.cn/t/64723",
-      "date": "2026-12-23"
-    },
-    {
-      "name": "龙哥",
-      "year": "04",
-      "title": "博客联盟大幅升级",
-      "url": "https://long.ge/18116.html",
-      "date": "2026-12-23"
+      "title": "46 项变化！给 Go 语言圣经补上十年进化史",
+      "url": "https://tonybai.com/2026/12/25/the-gpl-46-modern-go-changes/",
+      "date": "2026-12-24"
     }
   ],
   "2005": [
     {
-      "name": "王志勇",
+      "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "夜晚靓歌(15)：肤色和发型/完美的女神音色",
-      "url": "https://www.auiou.com/pub/2258",
-      "date": "2026-12-23"
+      "title": "ARM 版本的 Hackintosh",
+      "url": "https://blog.gslin.org/archives/2026/12/25/13435/arm-%e7%89%88%e6%9c%ac%e7%9a%84-hackintosh/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "破袜子",
+      "year": "05",
+      "title": "VPS服务商的运维刺客",
+      "url": "https://pewae.com/2026/12/a-novice-operations-engineers-experience-with-a-vps-provider.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "ACEVS",
+      "year": "05",
+      "title": "这个母亲伟大，三个高学历女儿渺小",
+      "url": "https://acevs.com/5451/",
+      "date": "2026-12-24"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "车祸",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-24-dads-car-accident.html",
-      "date": "2026-12-23"
-    },
-    {
-      "name": "忘记了回忆",
-      "year": "06",
-      "title": "记录",
-      "url": "https://ltmltm.cn/bk/1523.html",
-      "date": "2026-12-23"
+      "title": "昨天",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-25-yesterday.html",
+      "date": "2026-12-24"
     }
   ],
-  "2008": [
+  "2007": [
     {
-      "name": "杜郎俊赏",
-      "year": "08",
-      "title": "我有两个女儿",
-      "url": "https://dujun.io/i-have-two-daughters.html",
-      "date": "2026-12-23"
-    }
-  ],
-  "2009": [
-    {
-      "name": "1900的灯泡店",
-      "year": "09",
-      "title": "测试",
-      "url": "https://1900.live/post-20261223-113023-88c3418d/",
-      "date": "2026-12-23"
+      "name": "悠见",
+      "year": "07",
+      "title": "有些暴躁，控制不住自己的脾气",
+      "url": "https://yufm.com/662604.html",
+      "date": "2026-12-24"
     }
   ],
   "2012": [
     {
-      "name": "看川",
+      "name": "郭晓力",
       "year": "12",
-      "title": "抖音推出的「兴趣卡」，我花一天摸明白了",
-      "url": "https://kanchuan.com/blog/246",
-      "date": "2026-12-23"
-    },
-    {
-      "name": "水拍石",
-      "year": "12",
-      "title": "2026年小结",
-      "url": "https://www.leitao.cn/11716.html",
-      "date": "2026-12-23"
+      "title": "昨天和团队一起去听了 Next Token 年终录制 -20261224",
+      "url": "https://guoxiaoli.com/post/685.html",
+      "date": "2026-12-24"
     }
   ],
-  "2013": [
+  "2015": [
     {
-      "name": "林羽凡",
-      "year": "13",
-      "title": "我被Ai彻底搞废了，我的LinyufanMarkdownEditorTs编辑器增加了8类图表，可以渲染音乐五线谱，渲染流程图、时序图等",
-      "url": "https://www.linyufan.com/post/6180",
-      "date": "2026-12-23"
+      "name": "WordPress 知识宝库",
+      "year": "15",
+      "title": "워드프레스 '다른 업데이트가 현재 진행중입니다' 오류 해결 방법",
+      "url": "https://www.thewordcracker.com/intermediate/wordpress-another-update-is-currently-in-progress-fix/",
+      "date": "2026-12-24"
     }
   ],
   "2017": [
     {
-      "name": "碎言",
-      "year": "17",
-      "title": "丙午这一年",
-      "url": "https://suiyan.cc/blog/20261223093450",
-      "date": "2026-12-23"
-    },
-    {
       "name": "串串狗小刊",
       "year": "17",
-      "title": "Web 出海之多逛万兴的博客能发现新机会",
-      "url": "https://www.ccgxk.com/codeother/976.html",
-      "date": "2026-12-23"
+      "title": "Web 出海之只搞 Adsense 也能出成就！",
+      "url": "https://www.ccgxk.com/codeother/977.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "碎言",
+      "year": "17",
+      "title": "给访客地理位置、浏览器、系统等信息设置一个选择的开关",
+      "url": "https://suiyan.cc/blog/20261224195030",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "zj",
+      "year": "17",
+      "title": "日子缓缓，碎碎记录",
+      "url": "http://www.zjhuiwan.cn/info/20261224/5224482516980016.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "秋风于渭水",
+      "year": "17",
+      "title": "AHK 脚本管理器（AHKScriptManager）：把托盘里那一排“H”收起来",
+      "url": "https://www.tjsky.net/best-software/2392",
+      "date": "2026-12-24"
     }
   ],
-  "2019": [
+  "2018": [
     {
-      "name": "So!azy",
-      "year": "19",
-      "title": "救场的代价",
-      "url": "https://blog.solazy.me/20261223/",
-      "date": "2026-12-23"
+      "name": "TendCode",
+      "year": "18",
+      "title": "我开发了 PromptManager：单二进制自托管 AI 提示词平台",
+      "url": "https://tendcode.com/subject/article/promptmanager-selfhosted-ai-prompt-mcp/",
+      "date": "2026-12-24"
     }
   ],
   "2020": [
     {
-      "name": "优世界",
+      "name": "資工小廢物 - JN",
       "year": "20",
-      "title": "编译了一套写作App",
-      "url": "https://usj.cc/20261223225220.html",
-      "date": "2026-12-23"
+      "title": "善與惡",
+      "url": "https://blog.giveanornot.com/good-and-evil/",
+      "date": "2026-12-24"
     },
     {
       "name": "HEMING",
       "year": "20",
-      "title": "PPFlight LIFT S3+ CN2GIA/9929/CMIN2",
-      "url": "https://heming.org/3559.html",
-      "date": "2026-12-23"
-    },
-    {
-      "name": "資工小廢物 - JN",
-      "year": "20",
-      "title": "自由就是不自由，不自由就是自由",
-      "url": "https://blog.giveanornot.com/rotten-threads/",
-      "date": "2026-12-23"
-    }
-  ],
-  "2021": [
-    {
-      "name": "DevNow",
-      "year": "21",
-      "title": "Product Hunt 热榜 2026-12-23：Shop Honestly、Claude Opus 5.6、Recupra",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-23",
-      "date": "2026-12-23"
+      "title": "TCScloud S1-SEEDNET-300M DYN",
+      "url": "https://heming.org/3564.html",
+      "date": "2026-12-24"
     }
   ],
   "2023": [
     {
+      "name": "兔哥",
+      "year": "23",
+      "title": "UHDNow 2026 双旦特惠开启：全场 9 折，限时限量上线 2TB 一次性年付套餐",
+      "url": "https://uuzi.net/uhdnow-holiday-sale/",
+      "date": "2026-12-24"
+    },
+    {
       "name": "鹿泽",
       "year": "23",
-      "title": "为什么语义SEO比关键词排名更重要？",
-      "url": "https://www.bailuze.com/24921.html",
-      "date": "2026-12-23"
+      "title": "企业SEO：关键支柱、核心挑战与实战策略",
+      "url": "https://www.bailuze.com/24922.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "2025": [
+    {
+      "name": "Marcus",
+      "year": "25",
+      "title": "又坐圣诞节日车厢",
+      "url": "https://immarcus.com/blog/holiday-train-again",
+      "date": "2026-12-24"
     }
   ]
 };
