@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-25 23:28:26
+// 抓取日期:  2026-12-26 22:51:11
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,111 +8,131 @@ const latestArticlesByYear = {
     {
       "name": "Luca",
       "year": "00",
-      "title": "重新回到知识星球认真使用",
-      "url": "https://wulujia.com/notes/sp-note-20261225-202055/",
-      "date": "2026-12-25"
-    }
-  ],
-  "2001": [
-    {
-      "name": "nc-show",
-      "year": "01",
-      "title": "写在言泉输入法项目启动一周年 续",
-      "url": "https://nicrosoft.net/blog/2355/",
-      "date": "2026-12-25"
+      "title": "求测知识星球桌面版是否顺手",
+      "url": "https://wulujia.com/notes/sp-note-20261226-123621/",
+      "date": "2026-12-26"
     }
   ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "Better is possible",
-      "url": "https://seths.blog/2026/12/better-is-possible/",
-      "date": "2026-12-25"
+      "title": "Almanak",
+      "url": "https://seths.blog/2026/12/almanak/",
+      "date": "2026-12-26"
     }
   ],
   "2003": [
     {
-      "name": "王通",
+      "name": "愆伏",
       "year": "03",
-      "title": "王通：赚不到钱的人，往往是不会花钱",
-      "url": "https://www.ufoer.com/post/14927.html",
+      "title": "AI 说测试通过了，然后呢？",
+      "url": "https://www.tortorse.com/archives/ai-says-tests-passed-now-what/",
       "date": "2026-12-25"
     }
   ],
   "2005": [
-    {
-      "name": "王志勇",
-      "year": "05",
-      "title": "更新提示：《最近的系统折腾小记》新增2",
-      "url": "https://www.auiou.com/pub/10041",
-      "date": "2026-12-25"
-    },
-    {
-      "name": "ACEVS",
-      "year": "05",
-      "title": "碎片2026年12月24日",
-      "url": "https://acevs.com/5453/",
-      "date": "2026-12-25"
-    },
     {
       "name": "Gea-Suan Lin",
       "year": "05",
       "title": "Meta 的眼鏡在荷蘭被禁售",
       "url": "https://blog.gslin.org/archives/2026/12/26/13436/meta-%e7%9a%84%e7%9c%bc%e9%8f%a1%e5%9c%a8%e8%8d%b7%e8%98%ad%e8%a2%ab%e7%a6%81%e5%94%ae/",
       "date": "2026-12-25"
+    },
+    {
+      "name": "ACEVS",
+      "year": "05",
+      "title": "另一种游戏",
+      "url": "https://acevs.com/5455/",
+      "date": "2026-12-26"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "昨天",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-25-yesterday.html",
-      "date": "2026-12-24"
+      "title": "风骚律师s03e09",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-26-better-call-saul-s03e09.html",
+      "date": "2026-12-26"
     }
   ],
-  "2009": [
+  "2007": [
     {
-      "name": "标点符",
-      "year": "09",
-      "title": "Chronos-2 日频预测周节律校准实践指南",
-      "url": "https://www.biaodianfu.com/chronos-2-day-of-week-effect/",
-      "date": "2026-12-25"
+      "name": "树下语",
+      "year": "07",
+      "title": "AI真的让效率提升了,但是有些无法替代。",
+      "url": "https://yishu-life.com/index.php/archives/570.html",
+      "date": "2026-12-26"
     },
     {
-      "name": "1900的灯泡店",
-      "year": "09",
-      "title": "记忆锚点",
-      "url": "https://1900.live/post-20261225-144018-f5d217ce/",
-      "date": "2026-12-25"
+      "name": "朱小呆",
+      "year": "07",
+      "title": "我的2026 | 有人走了，有人还在",
+      "url": "https://zhujay.com/blog/blog_detail.html?id=1313",
+      "date": "2026-12-26"
     }
   ],
-  "2015": [
+  "2008": [
     {
-      "name": "WordPress 知识宝库",
-      "year": "15",
-      "title": "워드프레스 Wordfence 플러그인 비활성화가 안 되는 문제 해결 방법",
-      "url": "https://www.thewordcracker.com/basic/wordfence-plugin-cannot-be-deactivated-fix/",
-      "date": "2026-12-25"
+      "name": "Kwx",
+      "year": "08",
+      "title": "ChatGPT 新会话需重连5次解决方法",
+      "url": "https://kwx.cc/post/4000",
+      "date": "2026-12-26"
+    }
+  ],
+  "2012": [
+    {
+      "name": "Cysime",
+      "year": "12",
+      "title": "记一次HomePod Siri故障与修复",
+      "url": "https://blog.cysi.me/2026/12/homepod-siri-connection-issue/",
+      "date": "2026-12-26"
+    }
+  ],
+  "2013": [
+    {
+      "name": "林羽凡",
+      "year": "13",
+      "title": "”林羽凡笔记“的灵动岛应用开发第一个大版本完成了",
+      "url": "https://www.linyufan.com/post/6183",
+      "date": "2026-12-26"
+    }
+  ],
+  "2016": [
+    {
+      "name": "woodu",
+      "year": "16",
+      "title": "2026",
+      "url": "https://woodu.me/2026-2/",
+      "date": "2026-12-26"
     }
   ],
   "2017": [
     {
       "name": "串串狗小刊",
       "year": "17",
-      "title": "AI 时代，版本号命名法已经不合理了！",
-      "url": "https://www.ccgxk.com/978.html",
-      "date": "2026-12-25"
+      "title": "Web出海之善用变体词和GPT",
+      "url": "https://www.ccgxk.com/codeother/979.html",
+      "date": "2026-12-26"
     }
   ],
   "2018": [
     {
-      "name": "TendCode",
+      "name": "guanngxu",
       "year": "18",
-      "title": "浏览器插件开发：Popup、Options 与后台 Service Worker",
-      "url": "https://tendcode.com/subject/article/browser-extension-popup-options-service-worker/",
-      "date": "2026-12-25"
+      "title": "电平转换器基础知识",
+      "url": "https://www.guanngxu.com/asBsvJSki/",
+      "date": "2026-12-26"
+    }
+  ],
+  "2019": [
+    {
+      "name": "Zeruns",
+      "year": "19",
+      "title": "【开源】CommentGuard - Typecho 评论防垃圾插件，提交评论先过人机验证，五种方式可切换",
+      "url": "https://blog.zeruns.com/archives/981.html",
+      "date": "2026-12-26"
     }
   ],
   "2020": [
@@ -124,48 +144,36 @@ const latestArticlesByYear = {
       "date": "2026-12-25"
     },
     {
-      "name": "呆哥",
+      "name": "初然忆",
       "year": "20",
-      "title": "做了套新的表情系统，现在可以实时看到输入的表情了",
-      "url": "https://www.bing.you/thread-67389.htm",
-      "date": "2026-12-25"
+      "title": "转向正常人的作息",
+      "url": "https://www.imcry.vip/post/2026-12-26-2304/",
+      "date": "2026-12-26"
     },
     {
-      "name": "优世界",
+      "name": "HEMING",
       "year": "20",
-      "title": "两个闷葫芦的相亲",
-      "url": "https://usj.cc/20261225221426.html",
-      "date": "2026-12-25"
+      "title": "highendnetwork Seednet.Lavender",
+      "url": "https://heming.org/3575.html",
+      "date": "2026-12-26"
+    }
+  ],
+  "2021": [
+    {
+      "name": "DevNow",
+      "year": "21",
+      "title": "Product Hunt 热榜 2026-12-26：Pushary for Partners、Bun 1.5、Hunted Space 3",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-26",
+      "date": "2026-12-26"
     }
   ],
   "2023": [
     {
-      "name": "Siwei Li",
-      "year": "23",
-      "title": "使用 T3 Code",
-      "url": "https://siwei.li/why-i-use-t3-code/",
-      "date": "2026-12-25"
-    },
-    {
-      "name": "兔哥",
-      "year": "23",
-      "title": "做了个极简的科技情报聚合站 qingbao.cc：过滤水贴、外文中译，一页看完 10 大极客源",
-      "url": "https://uuzi.net/qingbao-cc-tech-rss-radar/",
-      "date": "2026-12-25"
-    },
-    {
       "name": "鹿泽",
       "year": "23",
-      "title": "初创企业的Google SEO策略：有机增长的完整指南",
-      "url": "https://www.bailuze.com/24938.html",
-      "date": "2026-12-25"
-    },
-    {
-      "name": "无敌",
-      "year": "23",
-      "title": "AI时代观察（三）：写作不再受限于自身的知识与能力",
-      "url": "https://blog.tangwudi.com/technology/cognition14875/",
-      "date": "2026-12-25"
+      "title": "什么是必应？Microsoft Bing搜索的定义与功能",
+      "url": "https://www.bailuze.com/24944.html",
+      "date": "2026-12-26"
     }
   ]
 };
