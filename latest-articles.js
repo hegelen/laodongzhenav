@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-26 22:51:11
+// 抓取日期:  2026-12-27 22:58:59
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,172 +8,168 @@ const latestArticlesByYear = {
     {
       "name": "Luca",
       "year": "00",
-      "title": "求测知识星球桌面版是否顺手",
-      "url": "https://wulujia.com/notes/sp-note-20261226-123621/",
-      "date": "2026-12-26"
+      "title": "每日阅读催生电子书工具",
+      "url": "https://wulujia.com/notes/sp-note-20261227-160651/",
+      "date": "2026-12-27"
     }
   ],
   "2002": [
     {
       "name": "seth",
       "year": "02",
-      "title": "Almanak",
-      "url": "https://seths.blog/2026/12/almanak/",
-      "date": "2026-12-26"
+      "title": "No secret code",
+      "url": "https://seths.blog/2026/12/no-secret-code/",
+      "date": "2026-12-27"
     }
   ],
-  "2003": [
+  "2004": [
     {
-      "name": "愆伏",
-      "year": "03",
-      "title": "AI 说测试通过了，然后呢？",
-      "url": "https://www.tortorse.com/archives/ai-says-tests-passed-now-what/",
-      "date": "2026-12-25"
+      "name": "TonyBai",
+      "year": "04",
+      "title": "Go 1.28 编译提速 20%？我拿真实项目测了一下",
+      "url": "https://tonybai.com/2026/12/28/go-1-28-early-export-build-benchmark/",
+      "date": "2026-12-27"
     }
   ],
   "2005": [
     {
+      "name": "云风",
+      "year": "05",
+      "title": "数学直觉",
+      "url": "https://blog.codingnow.com/2026/12/intuitive_feel_for_math.html",
+      "date": "2026-12-27"
+    },
+    {
       "name": "Gea-Suan Lin",
       "year": "05",
-      "title": "Meta 的眼鏡在荷蘭被禁售",
-      "url": "https://blog.gslin.org/archives/2026/12/26/13436/meta-%e7%9a%84%e7%9c%bc%e9%8f%a1%e5%9c%a8%e8%8d%b7%e8%98%ad%e8%a2%ab%e7%a6%81%e5%94%ae/",
-      "date": "2026-12-25"
+      "title": "抓滑鼠軌跡擋 bot 的偵測方式",
+      "url": "https://blog.gslin.org/archives/2026/12/28/13439/%e6%8a%93%e6%bb%91%e9%bc%a0%e8%bb%8c%e8%b7%a1%e6%93%8b-bot-%e7%9a%84%e5%81%b5%e6%b8%ac%e6%96%b9%e5%bc%8f/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "王志勇",
+      "year": "05",
+      "title": "更新提示：《25年前的网页树树/Webshu的前身》新增",
+      "url": "https://www.auiou.com/pub/10042",
+      "date": "2026-12-27"
     },
     {
       "name": "ACEVS",
       "year": "05",
-      "title": "另一种游戏",
-      "url": "https://acevs.com/5455/",
-      "date": "2026-12-26"
+      "title": "流放之路2简单攻略",
+      "url": "https://acevs.com/5457/",
+      "date": "2026-12-27"
     }
   ],
   "2006": [
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "风骚律师s03e09",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-26-better-call-saul-s03e09.html",
-      "date": "2026-12-26"
+      "title": "现在怎么从IRIS下载地震数据？",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-27-download-data-from-iris.html",
+      "date": "2026-12-27"
     }
   ],
   "2007": [
     {
-      "name": "树下语",
+      "name": "悠见",
       "year": "07",
-      "title": "AI真的让效率提升了,但是有些无法替代。",
-      "url": "https://yishu-life.com/index.php/archives/570.html",
-      "date": "2026-12-26"
-    },
-    {
-      "name": "朱小呆",
-      "year": "07",
-      "title": "我的2026 | 有人走了，有人还在",
-      "url": "https://zhujay.com/blog/blog_detail.html?id=1313",
-      "date": "2026-12-26"
-    }
-  ],
-  "2008": [
-    {
-      "name": "Kwx",
-      "year": "08",
-      "title": "ChatGPT 新会话需重连5次解决方法",
-      "url": "https://kwx.cc/post/4000",
-      "date": "2026-12-26"
-    }
-  ],
-  "2012": [
-    {
-      "name": "Cysime",
-      "year": "12",
-      "title": "记一次HomePod Siri故障与修复",
-      "url": "https://blog.cysi.me/2026/12/homepod-siri-connection-issue/",
-      "date": "2026-12-26"
+      "title": "写字打卡",
+      "url": "https://yufm.com/662608.html",
+      "date": "2026-12-27"
     }
   ],
   "2013": [
     {
       "name": "林羽凡",
       "year": "13",
-      "title": "”林羽凡笔记“的灵动岛应用开发第一个大版本完成了",
-      "url": "https://www.linyufan.com/post/6183",
-      "date": "2026-12-26"
+      "title": "林羽凡笔记“灵动岛”功能这次真的是最后一个版本了，增加了水滴融合效果",
+      "url": "https://www.linyufan.com/post/6184",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "WEB骇客",
+      "year": "13",
+      "title": "亚马逊用AI把Java重写成Rust，资源占用最高砍90%",
+      "url": "https://www.webhek.com/post/amazon-uses-ai-to-rewrite-java-in-rust-and-cut-resource-usage/",
+      "date": "2026-12-27"
     }
   ],
   "2016": [
     {
-      "name": "woodu",
+      "name": "太隐",
       "year": "16",
-      "title": "2026",
-      "url": "https://woodu.me/2026-2/",
-      "date": "2026-12-26"
+      "title": "2026 年度总结：三十而立 与 y = x³",
+      "url": "https://wangyurui.com/posts/2026nian-du-zong-jie-san-shi-er-li-yu-y-x3-fc3a485c",
+      "date": "2026-12-27"
     }
   ],
   "2017": [
     {
-      "name": "串串狗小刊",
+      "name": "碎言",
       "year": "17",
-      "title": "Web出海之善用变体词和GPT",
-      "url": "https://www.ccgxk.com/codeother/979.html",
-      "date": "2026-12-26"
+      "title": "差生玩具多",
+      "url": "https://suiyan.cc/blog/20261227212230",
+      "date": "2026-12-27"
     }
   ],
   "2018": [
     {
       "name": "guanngxu",
       "year": "18",
-      "title": "电平转换器基础知识",
-      "url": "https://www.guanngxu.com/asBsvJSki/",
-      "date": "2026-12-26"
+      "title": "自动控制入门：从烧开一壶水说起",
+      "url": "https://www.guanngxu.com/c7Ql5hin9u/",
+      "date": "2026-12-27"
     }
   ],
   "2019": [
     {
       "name": "Zeruns",
       "year": "19",
-      "title": "【开源】CommentGuard - Typecho 评论防垃圾插件，提交评论先过人机验证，五种方式可切换",
-      "url": "https://blog.zeruns.com/archives/981.html",
-      "date": "2026-12-26"
-    }
-  ],
-  "2020": [
-    {
-      "name": "Battle Le",
-      "year": "20",
-      "title": "2026 好物分享",
-      "url": "https://battlele.com/2026-buy/",
-      "date": "2026-12-25"
+      "title": "【开源】Discourse 场景化人机验证插件（discourse-captcha-guard），注册 / 登录 / 发帖 / 私信分别加验证码",
+      "url": "https://blog.zeruns.com/archives/983.html",
+      "date": "2026-12-27"
     },
     {
-      "name": "初然忆",
-      "year": "20",
-      "title": "转向正常人的作息",
-      "url": "https://www.imcry.vip/post/2026-12-26-2304/",
-      "date": "2026-12-26"
+      "name": "紫塞",
+      "year": "19",
+      "title": "从291秒到4.5秒，我只给紫塞加了几行代码",
+      "url": "https://zisai.com/posts/hugo-from-291-seconds-to-4-5/",
+      "date": "2026-12-27"
     },
     {
-      "name": "HEMING",
-      "year": "20",
-      "title": "highendnetwork Seednet.Lavender",
-      "url": "https://heming.org/3575.html",
-      "date": "2026-12-26"
+      "name": "So!azy",
+      "year": "19",
+      "title": "不邀功的洗车店",
+      "url": "https://blog.solazy.me/20261227/",
+      "date": "2026-12-27"
     }
   ],
   "2021": [
     {
-      "name": "DevNow",
+      "name": "辣条",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-26：Pushary for Partners、Bun 1.5、Hunted Space 3",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-26",
-      "date": "2026-12-26"
+      "title": "这一年过的还是挺快的，都快2027了",
+      "url": "https://www.latiao.org/2316.html",
+      "date": "2026-12-27"
     }
   ],
-  "2023": [
+  "2024": [
     {
-      "name": "鹿泽",
-      "year": "23",
-      "title": "什么是必应？Microsoft Bing搜索的定义与功能",
-      "url": "https://www.bailuze.com/24944.html",
-      "date": "2026-12-26"
+      "name": "倾城于你",
+      "year": "24",
+      "title": "SolidCraft：能让 AI 直接建模的开源参数化 CAD",
+      "url": "https://qninq.cn/archives/solidcraft-open-source-cad.html",
+      "date": "2026-12-27"
+    }
+  ],
+  "2025": [
+    {
+      "name": "Marcus",
+      "year": "25",
+      "title": "断更做软件",
+      "url": "https://immarcus.com/blog/blog-hiatus-writing-software",
+      "date": "2026-12-27"
     }
   ]
 };
