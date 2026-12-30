@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-29 02:23:04
+// 抓取日期:  2026-12-30 00:22:07
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,44 +8,21 @@ const latestArticlesByYear = {
     {
       "name": "seth",
       "year": "02",
-      "title": "Would you rather…",
-      "url": "https://seths.blog/2026/12/would-you-rather/",
-      "date": "2026-12-28"
+      "title": "Slogans vs. positioning",
+      "url": "https://seths.blog/2026/12/slogans-vs-positioning/",
+      "date": "2026-12-29"
     }
   ],
   "2003": [
     {
       "name": "王通",
       "year": "03",
-      "title": "王通：个人场域的训练方法，快速提升你的意识力",
-      "url": "https://www.ufoer.com/post/14944.html",
-      "date": "2026-12-28"
-    }
-  ],
-  "2004": [
-    {
-      "name": "TonyBai",
-      "year": "04",
-      "title": "Go 和 Rust 都没有的 try/catch，Blood 却加上了",
-      "url": "https://tonybai.com/2026/12/29/blood-error-handling-try-catch/",
-      "date": "2026-12-28"
+      "title": "王通：五步打造持久的个人IP（直播干货整理）",
+      "url": "https://www.ufoer.com/post/14948.html",
+      "date": "2026-12-29"
     }
   ],
   "2005": [
-    {
-      "name": "Gea-Suan Lin",
-      "year": "05",
-      "title": "OpenSSH 10.7 幾個蠻重要的宣告",
-      "url": "https://blog.gslin.org/archives/2026/12/29/13441/openssh-10-7-%e5%b9%be%e5%80%8b%e8%a0%bb%e9%87%8d%e8%a6%81%e7%9a%84%e5%ae%a3%e5%91%8a/",
-      "date": "2026-12-28"
-    },
-    {
-      "name": "王志勇",
-      "year": "05",
-      "title": "AI永远查不到的信息",
-      "url": "https://www.auiou.com/pub/2261",
-      "date": "2026-12-28"
-    },
     {
       "name": "ACEVS",
       "year": "05",
@@ -58,71 +35,96 @@ const latestArticlesByYear = {
     {
       "name": "SEISAMUSE",
       "year": "06",
-      "title": "狗剩",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-29-name.html",
-      "date": "2026-12-28"
+      "title": "医嘱",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-30-lose.html",
+      "date": "2026-12-30"
     }
   ],
-  "2012": [
+  "2007": [
     {
-      "name": "水拍石",
-      "year": "12",
-      "title": "年少轻狂",
-      "url": "https://www.leitao.cn/11723.html",
-      "date": "2026-12-28"
-    },
+      "name": "悠见",
+      "year": "07",
+      "title": "坚持写字，继续修行",
+      "url": "https://yufm.com/662612.html",
+      "date": "2026-12-29"
+    }
+  ],
+  "2009": [
     {
-      "name": "郭晓力",
-      "year": "12",
-      "title": "2026年终总结",
-      "url": "https://guoxiaoli.com/post/686.html",
-      "date": "2026-12-28"
+      "name": "标点符",
+      "year": "09",
+      "title": "Chronos-3 预测模型系统解读",
+      "url": "https://www.biaodianfu.com/chronos-3/",
+      "date": "2026-12-29"
     }
   ],
   "2013": [
     {
       "name": "蛋蛋",
       "year": "13",
-      "title": "《第九场，别回头》｜我给小乖乖搭了一座旧剧场",
-      "url": "https://wuqishi.com/archives/ninth-show-dont-look-back",
-      "date": "2026-12-28"
+      "title": "我把微信的灰度开关，装进了自己的手机",
+      "url": "https://wuqishi.com/archives/wclab-wechat-grayscale-switch-iphone",
+      "date": "2026-12-29"
+    }
+  ],
+  "2014": [
+    {
+      "name": "缙哥哥",
+      "year": "14",
+      "title": "阿里云盘26年12月最新扩容福利码分享",
+      "url": "https://www.dujin.org/17569.html",
+      "date": "2026-12-29"
     }
   ],
   "2015": [
     {
-      "name": "elmagnifico",
+      "name": "满心",
       "year": "15",
-      "title": "BE6500Pro开启SSH的新方式",
-      "url": "https://elmagnifico.tech/2026/12/29/MiRouter-BE6500Pro-SSH/",
-      "date": "2026-12-28"
+      "title": "喜提马宝宝一枚",
+      "url": "https://zhoutian.com/402.html",
+      "date": "2026-12-29"
     },
     {
-      "name": "WordPress 知识宝库",
+      "name": "elmagnifico",
       "year": "15",
-      "title": "워드프레스 문의폼 메일이 안 온다면? Resend로 해결하기",
-      "url": "https://www.thewordcracker.com/intermediate/fix-wordpress-contact-form-email-issues-with-resend/",
-      "date": "2026-12-28"
+      "title": "Courier 远程控制AI",
+      "url": "https://elmagnifico.tech/2026/12/30/Courier/",
+      "date": "2026-12-29"
     }
   ],
   "2017": [
     {
-      "name": "2broear",
+      "name": "zj",
       "year": "17",
-      "title": "市长热线– 日常记事（二百二十四）",
-      "url": "https://blog.2broear.com/weblog/28-12-2026_%e5%b8%82%e9%95%bf%e7%83%ad%e7%ba%bf-%e6%97%a5%e5%b8%b8%e8%ae%b0%e4%ba%8b%ef%bc%88%e4%ba%8c%e7%99%be%e4%ba%8c%e5%8d%81%e5%9b%9b%ef%bc%89",
-      "date": "2026-12-28"
+      "title": "下厨房·自己做饭20261229",
+      "url": "https://www.zjhuiwan.cn/info/20261229/5224582516470290.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "碎言",
+      "year": "17",
+      "title": "读《尼采哲思录》的顿悟",
+      "url": "https://suiyan.cc/blog/20261229213421",
+      "date": "2026-12-29"
     }
   ],
   "2019": [
     {
       "name": "So!azy",
       "year": "19",
-      "title": "嘴毒的人，往往心最善",
-      "url": "https://blog.solazy.me/20261228/",
-      "date": "2026-12-28"
+      "title": "别信什么「睡大觉理论」",
+      "url": "https://blog.solazy.me/20261229/",
+      "date": "2026-12-29"
     }
   ],
   "2020": [
+    {
+      "name": "Z次元",
+      "year": "20",
+      "title": "无标题",
+      "url": "https://blog.ahzoo.cn/diary/",
+      "date": "2026-12-29"
+    },
     {
       "name": "HEMING",
       "year": "20",
@@ -133,42 +135,42 @@ const latestArticlesByYear = {
   ],
   "2021": [
     {
-      "name": "DevNow",
+      "name": "Robes",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-28：Product Hunt Wrapped 2026、T3 Code v0.1.18、Blood Browser",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-28",
-      "date": "2026-12-28"
+      "title": "Slowpage 玻璃拟态主题 · 首发 58 元",
+      "url": "https://robes.xin/1287.html",
+      "date": "2026-12-29"
     },
     {
-      "name": "老苏",
+      "name": "DevNow",
       "year": "21",
-      "title": "医疗品牌的底子，是信任不是流量",
-      "url": "https://www.laosu.cc/archives/3446.html",
-      "date": "2026-12-28"
+      "title": "Product Hunt 热榜 2026-12-29：AI Engineering from Scratch、Conjuro、World Model for Agentic Commerce",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-29",
+      "date": "2026-12-29"
     }
   ],
   "2023": [
+    {
+      "name": "枫林灯语",
+      "year": "23",
+      "title": "论学校午晚餐（中学篇）",
+      "url": "https://blog.mfwt.top/index.php/archives/1771/",
+      "date": "2026-12-29"
+    },
     {
       "name": "兔哥",
       "year": "23",
       "title": "解决家庭网络总是断网，三五分钟之后又恢复正常的问题",
       "url": "https://uuzi.net/home-network-disconnect-fix/",
       "date": "2026-12-29"
-    },
-    {
-      "name": "湘铭",
-      "year": "23",
-      "title": "我的2026，想家的一年！",
-      "url": "https://xiangming.site/1241.html",
-      "date": "2026-12-28"
     }
   ],
   "2025": [
     {
-      "name": "Marcus",
+      "name": "左手平凡",
       "year": "25",
-      "title": "云 ☁",
-      "url": "https://immarcus.com/blog/cloud",
+      "title": "弹性布局 display: flex",
+      "url": "https://blog.perass.com/archives/950.html",
       "date": "2026-12-29"
     }
   ]
