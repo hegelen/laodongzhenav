@@ -1,5 +1,5 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-30 00:22:07
+// 抓取日期:  2026-12-31 00:28:42
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
@@ -8,170 +8,164 @@ const latestArticlesByYear = {
     {
       "name": "seth",
       "year": "02",
-      "title": "Slogans vs. positioning",
-      "url": "https://seths.blog/2026/12/slogans-vs-positioning/",
-      "date": "2026-12-29"
+      "title": "Age of slop (age of possibility)",
+      "url": "https://seths.blog/2026/12/age-of-slop-age-of-possibility/",
+      "date": "2026-12-30"
     }
   ],
   "2003": [
     {
       "name": "王通",
       "year": "03",
-      "title": "王通：五步打造持久的个人IP（直播干货整理）",
-      "url": "https://www.ufoer.com/post/14948.html",
-      "date": "2026-12-29"
+      "title": "王通：吸引力法则的本质原理，你也可以持续心想事成",
+      "url": "https://www.ufoer.com/post/14954.html",
+      "date": "2026-12-30"
+    }
+  ],
+  "2004": [
+    {
+      "name": "TonyBai",
+      "year": "04",
+      "title": "AI 写 Go 代码，这 10 类 Bug 依然要小心",
+      "url": "https://tonybai.com/2026/12/31/ai-go-code-10-bugs-to-watch/",
+      "date": "2026-12-30"
     }
   ],
   "2005": [
     {
+      "name": "当下",
+      "year": "05",
+      "title": "2026年空瓶合集",
+      "url": "https://blog.fueis.com/26-empty",
+      "date": "2026-12-30"
+    },
+    {
       "name": "ACEVS",
       "year": "05",
-      "title": "本来釜底抽芯，现在造芯的设备都可能被限制了",
-      "url": "https://acevs.com/5463/",
-      "date": "2026-12-29"
-    }
-  ],
-  "2006": [
+      "title": "小区门口来了网红葱花饼",
+      "url": "https://acevs.com/5465/",
+      "date": "2026-12-30"
+    },
     {
-      "name": "SEISAMUSE",
-      "year": "06",
-      "title": "医嘱",
-      "url": "https://www.seis-jun.xyz/blog/2026-12-30-lose.html",
+      "name": "Gea-Suan Lin",
+      "year": "05",
+      "title": "NIST 發表 Cryptographic Algorithm Transitions",
+      "url": "https://blog.gslin.org/archives/2026/12/31/13447/nist-%e7%99%bc%e8%a1%a8-cryptographic-algorithm-transitions/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "破袜子",
+      "year": "05",
+      "title": "2026读书记录",
+      "url": "https://pewae.com/2026/12/2026-reading-record.html",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "月光",
+      "year": "05",
+      "title": "月光博客2026年推荐阅读文章",
+      "url": "https://www.williamlong.info/archives/7575.html",
       "date": "2026-12-30"
     }
   ],
   "2007": [
     {
-      "name": "悠见",
+      "name": "龙天小筑",
       "year": "07",
-      "title": "坚持写字，继续修行",
-      "url": "https://yufm.com/662612.html",
-      "date": "2026-12-29"
+      "title": "诸城印象2026-大同",
+      "url": "https://www.dragongod.net/2026/12/%e8%af%b8%e5%9f%8e%e5%8d%b0%e8%b1%a12026-%e5%a4%a7%e5%90%8c/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "朱小呆",
+      "year": "07",
+      "title": "写给博友们的新年明信片",
+      "url": "https://zhujay.com/talk/talk_detail.html?id=1314",
+      "date": "2026-12-30"
     }
   ],
   "2009": [
     {
-      "name": "标点符",
+      "name": "异数",
       "year": "09",
-      "title": "Chronos-3 预测模型系统解读",
-      "url": "https://www.biaodianfu.com/chronos-3/",
-      "date": "2026-12-29"
-    }
-  ],
-  "2013": [
-    {
-      "name": "蛋蛋",
-      "year": "13",
-      "title": "我把微信的灰度开关，装进了自己的手机",
-      "url": "https://wuqishi.com/archives/wclab-wechat-grayscale-switch-iphone",
-      "date": "2026-12-29"
-    }
-  ],
-  "2014": [
-    {
-      "name": "缙哥哥",
-      "year": "14",
-      "title": "阿里云盘26年12月最新扩容福利码分享",
-      "url": "https://www.dujin.org/17569.html",
-      "date": "2026-12-29"
+      "title": "随笔 || 2026年年终总结",
+      "url": "https://www.yishu.pro/436.html",
+      "date": "2026-12-30"
     }
   ],
   "2015": [
     {
-      "name": "满心",
+      "name": "WordPress 知识宝库",
       "year": "15",
-      "title": "喜提马宝宝一枚",
-      "url": "https://zhoutian.com/402.html",
-      "date": "2026-12-29"
-    },
-    {
-      "name": "elmagnifico",
-      "year": "15",
-      "title": "Courier 远程控制AI",
-      "url": "https://elmagnifico.tech/2026/12/30/Courier/",
-      "date": "2026-12-29"
+      "title": "Wordfence 스캔과 CPU 급상승: 클라우드웨이즈 워드프레스 장애 사례",
+      "url": "https://www.thewordcracker.com/basic/wordfence-scan-cpu-spike-cloudways-wordpress/",
+      "date": "2026-12-30"
     }
   ],
   "2017": [
     {
-      "name": "zj",
+      "name": "串串狗小刊",
       "year": "17",
-      "title": "下厨房·自己做饭20261229",
-      "url": "https://www.zjhuiwan.cn/info/20261229/5224582516470290.html",
-      "date": "2026-12-29"
-    },
+      "title": "Web 出海之 Waffo 收款迎来大升级！",
+      "url": "https://www.ccgxk.com/codeother/982.html",
+      "date": "2026-12-30"
+    }
+  ],
+  "2018": [
     {
-      "name": "碎言",
-      "year": "17",
-      "title": "读《尼采哲思录》的顿悟",
-      "url": "https://suiyan.cc/blog/20261229213421",
-      "date": "2026-12-29"
+      "name": "吖远zzy",
+      "year": "18",
+      "title": "一台安卓手机上跑4个系统？（Android、iOS、鸿蒙、Windows）这几个开源项目也太酷了吧！",
+      "url": "https://www.hzv5.cn/2026/12/30/AndroidRun-HarmonyOS-iOS-Win11/",
+      "date": "2026-12-30"
     }
   ],
   "2019": [
     {
       "name": "So!azy",
       "year": "19",
-      "title": "别信什么「睡大觉理论」",
-      "url": "https://blog.solazy.me/20261229/",
-      "date": "2026-12-29"
+      "title": "职场里的「人精」",
+      "url": "https://blog.solazy.me/20261230/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "新世界的大门",
+      "year": "19",
+      "title": "2026-09-01 / 邮寄",
+      "url": "https://blog.xinshijiededa.men/daily/119/",
+      "date": "2026-12-30"
     }
   ],
   "2020": [
     {
-      "name": "Z次元",
+      "name": "我不是咕咕鸽",
       "year": "20",
-      "title": "无标题",
-      "url": "https://blog.ahzoo.cn/diary/",
-      "date": "2026-12-29"
+      "title": "用 Docker 自建开源版 NotebookLM——Open Notebook，跨资料问答、自由切换国产与本地模型｜好玩儿的Docker项目",
+      "url": "https://blog.laoda.de/archives/docker-compose-install-open-notebook",
+      "date": "2026-12-30"
     },
     {
-      "name": "HEMING",
+      "name": "Battle Le",
       "year": "20",
-      "title": "Tennessee,USA Residential Broadband VPS",
-      "url": "https://heming.org/3582.html",
-      "date": "2026-12-29"
+      "title": "感冒、流感和发烧有什么区别？如何正确用药，避免盲目吃药",
+      "url": "https://battlele.com/cold-flu-fever-medicine-guide/",
+      "date": "2026-12-30"
     }
   ],
   "2021": [
     {
-      "name": "Robes",
+      "name": "DAIDAIFU",
       "year": "21",
-      "title": "Slowpage 玻璃拟态主题 · 首发 58 元",
-      "url": "https://robes.xin/1287.html",
-      "date": "2026-12-29"
+      "title": "玩游戏和被游戏玩",
+      "url": "https://www.ddf.im/index.php/2026/12/30/1295.html",
+      "date": "2026-12-30"
     },
     {
       "name": "DevNow",
       "year": "21",
-      "title": "Product Hunt 热榜 2026-12-29：AI Engineering from Scratch、Conjuro、World Model for Agentic Commerce",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-29",
-      "date": "2026-12-29"
-    }
-  ],
-  "2023": [
-    {
-      "name": "枫林灯语",
-      "year": "23",
-      "title": "论学校午晚餐（中学篇）",
-      "url": "https://blog.mfwt.top/index.php/archives/1771/",
-      "date": "2026-12-29"
-    },
-    {
-      "name": "兔哥",
-      "year": "23",
-      "title": "解决家庭网络总是断网，三五分钟之后又恢复正常的问题",
-      "url": "https://uuzi.net/home-network-disconnect-fix/",
-      "date": "2026-12-29"
-    }
-  ],
-  "2025": [
-    {
-      "name": "左手平凡",
-      "year": "25",
-      "title": "弹性布局 display: flex",
-      "url": "https://blog.perass.com/archives/950.html",
-      "date": "2026-12-29"
+      "title": "Product Hunt 热榜 2026-12-30：Claude Saved Logins、Mito Upload Your Existing Labs、NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-30",
+      "date": "2026-12-30"
     }
   ]
 };
