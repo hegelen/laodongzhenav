@@ -1,171 +1,179 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2026-12-31 00:28:42
+// 抓取日期:  2027-01-01 00:11:19
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2002": [
+  "2001": [
     {
-      "name": "seth",
-      "year": "02",
-      "title": "Age of slop (age of possibility)",
-      "url": "https://seths.blog/2026/12/age-of-slop-age-of-possibility/",
-      "date": "2026-12-30"
-    }
-  ],
-  "2003": [
-    {
-      "name": "王通",
-      "year": "03",
-      "title": "王通：吸引力法则的本质原理，你也可以持续心想事成",
-      "url": "https://www.ufoer.com/post/14954.html",
-      "date": "2026-12-30"
+      "name": "nc-show",
+      "year": "01",
+      "title": "2026 人生第四个本命年",
+      "url": "https://nicrosoft.net/blog/2356/",
+      "date": "2026-12-31"
     }
   ],
   "2004": [
     {
       "name": "TonyBai",
       "year": "04",
-      "title": "AI 写 Go 代码，这 10 类 Bug 依然要小心",
-      "url": "https://tonybai.com/2026/12/31/ai-go-code-10-bugs-to-watch/",
-      "date": "2026-12-30"
+      "title": "2027 年第一门编程语言：半小时学会 Blood",
+      "url": "https://tonybai.com/2027/01/01/half-hour-to-learn-blood/",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Jake",
+      "year": "04",
+      "title": "一年又一年——2027，创业已半年",
+      "url": "https://jaketao.com/year-after-year-2027",
+      "date": "2026-12-31"
     }
   ],
   "2005": [
     {
-      "name": "当下",
-      "year": "05",
-      "title": "2026年空瓶合集",
-      "url": "https://blog.fueis.com/26-empty",
-      "date": "2026-12-30"
-    },
-    {
       "name": "ACEVS",
       "year": "05",
-      "title": "小区门口来了网红葱花饼",
-      "url": "https://acevs.com/5465/",
-      "date": "2026-12-30"
+      "title": "碎片2026年12月31日",
+      "url": "https://acevs.com/5468/",
+      "date": "2026-12-31"
     },
     {
-      "name": "Gea-Suan Lin",
+      "name": "王志勇",
       "year": "05",
-      "title": "NIST 發表 Cryptographic Algorithm Transitions",
-      "url": "https://blog.gslin.org/archives/2026/12/31/13447/nist-%e7%99%bc%e8%a1%a8-cryptographic-algorithm-transitions/",
-      "date": "2026-12-30"
+      "title": "关于蔚县的正确读音",
+      "url": "https://www.auiou.com/pub/2262",
+      "date": "2026-12-31"
+    }
+  ],
+  "2006": [
+    {
+      "name": "bang",
+      "year": "06",
+      "title": "密码保护：2026",
+      "url": "https://blog.cnbang.net/living/4293/",
+      "date": "2026-12-31"
     },
     {
-      "name": "破袜子",
-      "year": "05",
-      "title": "2026读书记录",
-      "url": "https://pewae.com/2026/12/2026-reading-record.html",
-      "date": "2026-12-30"
+      "name": "bang",
+      "year": "06",
+      "title": "密码保护：2026",
+      "url": "https://blog.cnbang.net/living/4293/",
+      "date": "2026-12-31"
     },
     {
-      "name": "月光",
-      "year": "05",
-      "title": "月光博客2026年推荐阅读文章",
-      "url": "https://www.williamlong.info/archives/7575.html",
-      "date": "2026-12-30"
+      "name": "bang",
+      "year": "06",
+      "title": "密码保护：2026",
+      "url": "https://blog.cnbang.net/living/4293/",
+      "date": "2026-12-31"
     }
   ],
   "2007": [
     {
-      "name": "龙天小筑",
-      "year": "07",
-      "title": "诸城印象2026-大同",
-      "url": "https://www.dragongod.net/2026/12/%e8%af%b8%e5%9f%8e%e5%8d%b0%e8%b1%a12026-%e5%a4%a7%e5%90%8c/",
-      "date": "2026-12-30"
-    },
-    {
       "name": "朱小呆",
       "year": "07",
-      "title": "写给博友们的新年明信片",
-      "url": "https://zhujay.com/talk/talk_detail.html?id=1314",
-      "date": "2026-12-30"
+      "title": "新年快乐！元旦好彩头已送达，互动榜三强也来报到",
+      "url": "https://zhujay.com/talk/talk_detail.html?id=1317",
+      "date": "2026-12-31"
+    }
+  ],
+  "2008": [
+    {
+      "name": "杜郎俊赏",
+      "year": "08",
+      "title": "2027 新年快乐",
+      "url": "https://dujun.io/happy-new-year-2027.html",
+      "date": "2026-12-31"
     }
   ],
   "2009": [
     {
-      "name": "异数",
+      "name": "欧雷流",
       "year": "09",
-      "title": "随笔 || 2026年年终总结",
-      "url": "https://www.yishu.pro/436.html",
-      "date": "2026-12-30"
+      "title": "我的「人生集团公司」要「倒闭」了",
+      "url": "https://ourai.ws/posts/i-will-die-if-i-no-longer-have-a-sustainable-income/",
+      "date": "2026-12-31"
     }
   ],
-  "2015": [
+  "2012": [
     {
-      "name": "WordPress 知识宝库",
-      "year": "15",
-      "title": "Wordfence 스캔과 CPU 급상승: 클라우드웨이즈 워드프레스 장애 사례",
-      "url": "https://www.thewordcracker.com/basic/wordfence-scan-cpu-spike-cloudways-wordpress/",
-      "date": "2026-12-30"
+      "name": "贱志",
+      "year": "12",
+      "title": "请回答 2026",
+      "url": "https://fatesinger.com/106538",
+      "date": "2026-12-31"
     }
   ],
   "2017": [
     {
-      "name": "串串狗小刊",
+      "name": "科学空间",
       "year": "17",
-      "title": "Web 出海之 Waffo 收款迎来大升级！",
-      "url": "https://www.ccgxk.com/codeother/982.html",
-      "date": "2026-12-30"
+      "title": "谈谈Any-Gram的重构和拓展",
+      "url": "https://kexue.fm/archives/12054",
+      "date": "2026-12-31"
     }
   ],
   "2018": [
     {
-      "name": "吖远zzy",
+      "name": "guanngxu",
       "year": "18",
-      "title": "一台安卓手机上跑4个系统？（Android、iOS、鸿蒙、Windows）这几个开源项目也太酷了吧！",
-      "url": "https://www.hzv5.cn/2026/12/30/AndroidRun-HarmonyOS-iOS-Win11/",
-      "date": "2026-12-30"
+      "title": "图解峰值电流模式同步 BUCK 环路补偿",
+      "url": "https://www.guanngxu.com/MsgTTtch1y/",
+      "date": "2026-12-31"
     }
   ],
   "2019": [
     {
-      "name": "So!azy",
+      "name": "Allen Hua",
       "year": "19",
-      "title": "职场里的「人精」",
-      "url": "https://blog.solazy.me/20261230/",
-      "date": "2026-12-30"
-    },
-    {
-      "name": "新世界的大门",
-      "year": "19",
-      "title": "2026-09-01 / 邮寄",
-      "url": "https://blog.xinshijiededa.men/daily/119/",
-      "date": "2026-12-30"
+      "title": "写在 2026 的尾巴，2027 见",
+      "url": "https://hellodk.cn/post/1232",
+      "date": "2026-12-31"
     }
   ],
   "2020": [
     {
-      "name": "我不是咕咕鸽",
+      "name": "呆哥",
       "year": "20",
-      "title": "用 Docker 自建开源版 NotebookLM——Open Notebook，跨资料问答、自由切换国产与本地模型｜好玩儿的Docker项目",
-      "url": "https://blog.laoda.de/archives/docker-compose-install-open-notebook",
-      "date": "2026-12-30"
-    },
-    {
-      "name": "Battle Le",
-      "year": "20",
-      "title": "感冒、流感和发烧有什么区别？如何正确用药，避免盲目吃药",
-      "url": "https://battlele.com/cold-flu-fever-medicine-guide/",
-      "date": "2026-12-30"
+      "title": "一封写给你的年终来信",
+      "url": "https://www.bing.you/thread-67573.htm",
+      "date": "2026-12-31"
     }
   ],
   "2021": [
     {
-      "name": "DAIDAIFU",
+      "name": "Robes",
       "year": "21",
-      "title": "玩游戏和被游戏玩",
-      "url": "https://www.ddf.im/index.php/2026/12/30/1295.html",
-      "date": "2026-12-30"
-    },
+      "title": "关于robes主题不再提供下载的原因",
+      "url": "https://robes.xin/1291.html",
+      "date": "2026-12-31"
+    }
+  ],
+  "2023": [
     {
-      "name": "DevNow",
-      "year": "21",
-      "title": "Product Hunt 热榜 2026-12-30：Claude Saved Logins、Mito Upload Your Existing Labs、NVIDIA Open Computer Agent (NOCA)",
-      "url": "https://www.laughingzhu.cn/posts/ph-daily-2026-12-30",
-      "date": "2026-12-30"
+      "name": "liseezn",
+      "year": "23",
+      "title": "博客挂了一天：容器里能打开，宿主机却全超时",
+      "url": "https://blog.liseezn.top/1464.html/",
+      "date": "2026-12-31"
+    }
+  ],
+  "2024": [
+    {
+      "name": "姓王者",
+      "year": "24",
+      "title": "秋风过长廊，疏灯照薄霜——2026 年终总结",
+      "url": "https://xingwangzhe.fun/posts/fybh2026/",
+      "date": "2026-12-31"
+    }
+  ],
+  "2025": [
+    {
+      "name": "Marcus",
+      "year": "25",
+      "title": "2027 新年立志",
+      "url": "https://immarcus.com/blog/new-years-resolution-2027",
+      "date": "2027-01-01"
     }
   ]
 };
