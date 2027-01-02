@@ -1,178 +1,170 @@
 // ==================== latest-articles.js ====================
-// 抓取日期:  2027-01-01 00:11:19
+// 抓取日期:  2027-01-02 00:37:08
 // 只抓取最近14天内的文章，共 20 篇
 // 目标 20 篇，实际 20 篇
 
 const latestArticlesByYear = {
-  "2001": [
-    {
-      "name": "nc-show",
-      "year": "01",
-      "title": "2026 人生第四个本命年",
-      "url": "https://nicrosoft.net/blog/2356/",
-      "date": "2026-12-31"
-    }
-  ],
   "2004": [
     {
-      "name": "TonyBai",
+      "name": "delphij",
       "year": "04",
-      "title": "2027 年第一门编程语言：半小时学会 Blood",
-      "url": "https://tonybai.com/2027/01/01/half-hour-to-learn-blood/",
-      "date": "2026-12-31"
-    },
-    {
-      "name": "Jake",
-      "year": "04",
-      "title": "一年又一年——2027，创业已半年",
-      "url": "https://jaketao.com/year-after-year-2027",
-      "date": "2026-12-31"
+      "title": "TLS证书密钥轮转：P-384与DANE迁移记录",
+      "url": "https://blog.delphij.net/posts/2027/01/new-cert/",
+      "date": "2027-01-01"
     }
   ],
   "2005": [
     {
       "name": "ACEVS",
       "year": "05",
-      "title": "碎片2026年12月31日",
-      "url": "https://acevs.com/5468/",
-      "date": "2026-12-31"
+      "title": "流放之路2懒人玩法",
+      "url": "https://acevs.com/5470/",
+      "date": "2027-01-01"
     },
     {
-      "name": "王志勇",
+      "name": "月光",
       "year": "05",
-      "title": "关于蔚县的正确读音",
-      "url": "https://www.auiou.com/pub/2262",
-      "date": "2026-12-31"
+      "title": "2026年财经年度总结",
+      "url": "https://www.williamlong.info/archives/7576.html",
+      "date": "2027-01-01"
     }
   ],
   "2006": [
     {
-      "name": "bang",
+      "name": "黄杰敏",
       "year": "06",
-      "title": "密码保护：2026",
-      "url": "https://blog.cnbang.net/living/4293/",
-      "date": "2026-12-31"
-    },
-    {
-      "name": "bang",
-      "year": "06",
-      "title": "密码保护：2026",
-      "url": "https://blog.cnbang.net/living/4293/",
-      "date": "2026-12-31"
-    },
-    {
-      "name": "bang",
-      "year": "06",
-      "title": "密码保护：2026",
-      "url": "https://blog.cnbang.net/living/4293/",
-      "date": "2026-12-31"
-    }
-  ],
-  "2007": [
-    {
-      "name": "朱小呆",
-      "year": "07",
-      "title": "新年快乐！元旦好彩头已送达，互动榜三强也来报到",
-      "url": "https://zhujay.com/talk/talk_detail.html?id=1317",
-      "date": "2026-12-31"
-    }
-  ],
-  "2008": [
-    {
-      "name": "杜郎俊赏",
-      "year": "08",
-      "title": "2027 新年快乐",
-      "url": "https://dujun.io/happy-new-year-2027.html",
-      "date": "2026-12-31"
+      "title": "二〇二七新年贺词｜四十知微录",
+      "url": "https://www.jiemin.com/archives/1847.html",
+      "date": "2027-01-01"
     }
   ],
   "2009": [
     {
-      "name": "欧雷流",
+      "name": "lms",
       "year": "09",
-      "title": "我的「人生集团公司」要「倒闭」了",
-      "url": "https://ourai.ws/posts/i-will-die-if-i-no-longer-have-a-sustainable-income/",
-      "date": "2026-12-31"
+      "title": "2026最后两天用AI升级了一下WordPress主题",
+      "url": "https://lms.im/magic/upgrade-a-wordpress-theme-end-of-2026/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "标点符",
+      "year": "09",
+      "title": "上海打车难背后的数字逻辑",
+      "url": "https://www.biaodianfu.com/logic-behind-the-surplus-capacity/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "老刘",
+      "year": "09",
+      "title": "回了一趟老家",
+      "url": "https://www.iliu.org/posts/shoutou-old-house/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "1900的灯泡店",
+      "year": "09",
+      "title": "2026回望",
+      "url": "https://1900.live/2026-huiwang/",
+      "date": "2027-01-01"
+    }
+  ],
+  "2011": [
+    {
+      "name": "唐巧",
+      "year": "11",
+      "title": "2026 年个人总结",
+      "url": "https://blog.devtang.com/2027/01/01/2026-summary/",
+      "date": "2027-01-01"
     }
   ],
   "2012": [
     {
-      "name": "贱志",
+      "name": "Cysime",
       "year": "12",
-      "title": "请回答 2026",
-      "url": "https://fatesinger.com/106538",
-      "date": "2026-12-31"
+      "title": "新域名上线！（而且备案了）",
+      "url": "https://blog.yukiakari.net/2027/01/beian-and-new-site-domain/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "水拍石",
+      "year": "12",
+      "title": "全国净资产超千万的家庭可能就200万户",
+      "url": "https://www.leitao.cn/11730.html",
+      "date": "2027-01-01"
     }
   ],
   "2017": [
     {
-      "name": "科学空间",
+      "name": "串串狗小刊",
       "year": "17",
-      "title": "谈谈Any-Gram的重构和拓展",
-      "url": "https://kexue.fm/archives/12054",
-      "date": "2026-12-31"
+      "title": "黑科技，让安卓上直接跑 Winodws 应用程序！",
+      "url": "https://www.ccgxk.com/984.html",
+      "date": "2027-01-01"
     }
   ],
   "2018": [
     {
-      "name": "guanngxu",
+      "name": "TendCode",
       "year": "18",
-      "title": "图解峰值电流模式同步 BUCK 环路补偿",
-      "url": "https://www.guanngxu.com/MsgTTtch1y/",
-      "date": "2026-12-31"
+      "title": "模型的思考强度怎么设？Codex、DSH、ZCode 配置对比",
+      "url": "https://tendcode.com/subject/article/reasoning-effort-guide/",
+      "date": "2027-01-01"
     }
   ],
   "2019": [
     {
-      "name": "Allen Hua",
+      "name": "So!azy",
       "year": "19",
-      "title": "写在 2026 的尾巴，2027 见",
-      "url": "https://hellodk.cn/post/1232",
-      "date": "2026-12-31"
+      "title": "新年好",
+      "url": "https://blog.solazy.me/20270101/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "瓜老汉",
+      "year": "19",
+      "title": "2027新年快乐，迎接2027的到来！",
+      "url": "http://www.gualaohan.com/post/833",
+      "date": "2027-01-01"
     }
   ],
   "2020": [
     {
-      "name": "呆哥",
+      "name": "資工小廢物 - JN",
       "year": "20",
-      "title": "一封写给你的年终来信",
-      "url": "https://www.bing.you/thread-67573.htm",
-      "date": "2026-12-31"
-    }
-  ],
-  "2021": [
+      "title": "回顧 2026 的七個問題",
+      "url": "https://blog.giveanornot.com/7-question-2026/",
+      "date": "2027-01-01"
+    },
     {
-      "name": "Robes",
-      "year": "21",
-      "title": "关于robes主题不再提供下载的原因",
-      "url": "https://robes.xin/1291.html",
-      "date": "2026-12-31"
+      "name": "优世界",
+      "year": "20",
+      "title": "博客 26 数据汇总",
+      "url": "https://usj.cc/20270101141931.html",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Battle Le",
+      "year": "20",
+      "title": "2027 个体工商户报税指南：经营所得表申报记录",
+      "url": "https://battlele.com/individual-business-tax-guide/",
+      "date": "2027-01-01"
     }
   ],
   "2023": [
     {
-      "name": "liseezn",
+      "name": "无敌",
       "year": "23",
-      "title": "博客挂了一天：容器里能打开，宿主机却全超时",
-      "url": "https://blog.liseezn.top/1464.html/",
-      "date": "2026-12-31"
+      "title": "个人知识工程（三）：从博客文章到 LLM Wiki 的设计与实践",
+      "url": "https://blog.tangwudi.com/technology/homedatacenter14906/",
+      "date": "2027-01-01"
     }
   ],
   "2024": [
     {
-      "name": "姓王者",
+      "name": "ImQi1",
       "year": "24",
-      "title": "秋风过长廊，疏灯照薄霜——2026 年终总结",
-      "url": "https://xingwangzhe.fun/posts/fybh2026/",
-      "date": "2026-12-31"
-    }
-  ],
-  "2025": [
-    {
-      "name": "Marcus",
-      "year": "25",
-      "title": "2027 新年立志",
-      "url": "https://immarcus.com/blog/new-years-resolution-2027",
+      "title": "开源仓库被滥用，结果有些不尽人意",
+      "url": "https://imqi1.com/content/note/1028",
       "date": "2027-01-01"
     }
   ]
